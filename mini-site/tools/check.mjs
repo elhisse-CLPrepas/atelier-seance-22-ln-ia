@@ -1,0 +1,21 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { nouveauCarnet,serialiser,lireCarnet,produirePieces,coherence } from '../src/carnet.js';
+import { createZip } from '../src/zip.js';
+import { ressources,prompts } from '../src/data.js';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const slides=JSON.parse(await fs.readFile(path.join(root,'src/diapositives.json'),'utf8'));
+assert.equal(slides.length,24,'24 vues attendues');
+assert.equal(new Set(prompts.map(p=>p.id)).size,6);
+const c=nouveauCarnet();c.champs.alias='Essai pédagogique';c.champs.prompt='Première ligne\nDeuxième ligne : été & <texte>';c.champs.reponseV1='Réponse initiale conservée';c.champs.reponseV2='Réponse corrigée';
+assert.deepEqual(lireCarnet(serialiser(c)),c,'Aller-retour JSON');
+assert.throws(()=>lireCarnet('{}'));
+const wrong=JSON.parse(serialiser(c));wrong.carnet.champs.statutAvant='VALIDE AUTOMATIQUE';assert.throws(()=>lireCarnet(JSON.stringify(wrong)));
+const pieces=produirePieces(c);assert.equal(pieces.length,7);assert(pieces.some(p=>p.name==='07-portfolio/preuve-22-atelier-numerique.md'));assert(pieces.find(p=>p.name.includes('prompt-et-reponse')).data.includes(c.champs.prompt));
+const zip=Buffer.from(await createZip(pieces).arrayBuffer());assert.equal(zip.readUInt32LE(0),0x04034b50,'Signature ZIP');assert.equal(zip.readUInt32LE(zip.length-22),0x06054b50,'Fin ZIP');
+c.champs.statutAvant='RÉUSSI';assert(coherence(c).length>0,'Observation requise pour réussite');c.champs.testAvant='Contrôle réellement observé';assert.equal(coherence(c).length,0);c.champs.statutCommit='RÉALISÉ';assert(coherence(c).length>0,'Hash requis pour commit déclaré');
+for(const [,file]of ressources){await fs.access(path.join(root,'public/ressources',file));await fs.access(path.join(root,'dist/ressources',file));}
+await fs.access(path.join(root,'dist/ouvrir-sans-installation.html'));
+console.log('S22 : contenu, aller-retour JSON, refus JSON invalide, réponses conservées, ZIP et ressources vérifiés.');

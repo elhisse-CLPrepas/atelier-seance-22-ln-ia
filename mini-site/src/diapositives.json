@@ -1,0 +1,501 @@
+[
+  {
+    "title": "Manipuler dans l’atelier\nVS Code et Codex",
+    "subtitle": "Une amélioration limitée jusqu’au commit local contrôlé",
+    "kicker": "CHALLENGE 100 JOURS",
+    "points": [
+      "Module 06, semaine 11, séance 22",
+      "Lundi 7 décembre 2026",
+      "Prof. Abderrahman EL HISSE",
+      "V1.0 à relire"
+    ],
+    "notes": [
+      "Ouvrir en rappelant le projet du Module 05 et les pièces produites en S21.",
+      "Annonce : chacun clarifiera le README de sa copie puis montrera les contrôles réellement réalisés.",
+      "90 minutes pour le socle. Prévoir jusqu’à 30 minutes supplémentaires pour la reprise et la relecture. Aucun horaire n’est fixé dans la source automne."
+    ],
+    "source": [
+      "https://github.com/elhisse-CLPrepas/challenge-01-juin-2026/blob/main/05-PROGRAMME-PEDAGOGIQUE/MODULE-06/01-SEANCES/pack-documentaire-seance-22-v1-a-valider/01-support-formateur-seance-22-v1-a-valider.md"
+    ],
+    "kind": "cover"
+  },
+  {
+    "title": "Votre livrable à la fin de S22",
+    "subtitle": "Un tiers peut comprendre le changement et vérifier sa trace",
+    "kicker": "RÉSULTAT ATTENDU",
+    "points": [
+      "Un README fidèle au projet et plus facile à utiliser.",
+      "Un changement relu et des tests renseignés.",
+      "Un commit local limité ou un blocage expliqué.",
+      "Une preuve 22 et une décision humaine."
+    ],
+    "notes": [
+      "Question de départ : si un collègue ouvre votre dossier demain, saura-t-il lancer et contrôler le projet ?",
+      "Faire distinguer un fichier visible, un test exécuté et un résultat interprété.",
+      "Un candidat sans Git peut produire les autres pièces. Son commit reste NON RÉALISÉ avec la cause."
+    ],
+    "source": [
+      "https://github.com/elhisse-CLPrepas/challenge-01-juin-2026/blob/main/05-PROGRAMME-PEDAGOGIQUE/MODULE-06/01-SEANCES/pack-documentaire-seance-22-v1-a-valider/01-support-formateur-seance-22-v1-a-valider.md"
+    ],
+    "kind": "points"
+  },
+  {
+    "title": "La place de S22 dans le module",
+    "subtitle": "La copie et les pièces de S21 deviennent notre point de départ",
+    "kicker": "CONTINUITÉ",
+    "points": [
+      "S21, 4 décembre : observer et organiser.",
+      "S22, 7 décembre : piloter une amélioration limitée.",
+      "S23, 11 décembre : approfondir Git et GitHub.",
+      "S24, 14 décembre : formaliser et présenter les preuves."
+    ],
+    "notes": [
+      "Source calendrier : S21-Relais-S22.md, pack automne.",
+      "La source du dépôt est antérieure. On reprend sa progression sans reprendre ses dates d’août.",
+      "Le socle S22 se termine en local. Les actions distantes appartiennent à un périmètre pédagogique séparé."
+    ],
+    "source": [
+      "https://github.com/elhisse-CLPrepas/challenge-01-juin-2026/blob/main/05-PROGRAMME-PEDAGOGIQUE/MODULE-06/01-SEANCES/pack-documentaire-seance-22-v1-a-valider/01-support-formateur-seance-22-v1-a-valider.md",
+      "Pack Atelier S21 LN-IA, 2 décembre 2026, ressources/S21-Relais-S22.md"
+    ],
+    "kind": "progression"
+  },
+  {
+    "title": "Un parcours de 90 minutes",
+    "subtitle": "30 minutes supplémentaires pour reprendre un blocage ou relire en binôme",
+    "kicker": "DÉROULÉ",
+    "points": [
+      "0–10 min : reprise S21, racine et référence.",
+      "10–25 min : démonstration guidée.",
+      "25–40 min : mission, prompt et plan.",
+      "40–60 min : modification et tests.",
+      "60–75 min : diff, index et commit local.",
+      "75–90 min : preuve, relecture et relais."
+    ],
+    "notes": [
+      "Socle de 90 minutes, avec 30 minutes facultatives de 90 à 120 minutes pour reprendre un blocage ou approfondir la relecture.",
+      "La démonstration précède le cadrage individuel. Le candidat travaille ensuite dans sa copie.",
+      "Cette répartition adapte la durée source de 90 à 120 minutes au pack automne.",
+      "Préparer les outils et la version de départ Git avant la séance. Le parcours de secours permet de conserver la trace du travail lorsqu’un outil manque."
+    ],
+    "source": [
+      "https://github.com/elhisse-CLPrepas/challenge-01-juin-2026/blob/main/05-PROGRAMME-PEDAGOGIQUE/MODULE-06/01-SEANCES/pack-documentaire-seance-22-v1-a-valider/01-support-formateur-seance-22-v1-a-valider.md"
+    ],
+    "kind": "agenda"
+  },
+  {
+    "title": "Vous gardez la décision",
+    "subtitle": "Chaque outil a une fonction dans l’atelier",
+    "kicker": "RÔLES",
+    "points": [
+      "Vous : objectif, périmètre et décision.",
+      "VS Code : fichiers, recherche et aperçu.",
+      "Codex : lecture, proposition et modifications autorisées.",
+      "Git : différences et historique local."
+    ],
+    "notes": [
+      "Demander au groupe : qui peut dire qu’un contenu est correct pour son public ?",
+      "Codex peut exécuter des commandes selon ses permissions. Le candidat doit lire les résultats et vérifier les fichiers.",
+      "Git mémorise des versions suivies. Cela ne remplace pas la sauvegarde complète du dossier."
+    ],
+    "source": [
+      "https://github.com/elhisse-CLPrepas/challenge-01-juin-2026/blob/main/05-PROGRAMME-PEDAGOGIQUE/MODULE-06/01-SEANCES/pack-documentaire-seance-22-v1-a-valider/01-support-formateur-seance-22-v1-a-valider.md"
+    ],
+    "kind": "roles"
+  },
+  {
+    "title": "Ouvrez la bonne copie",
+    "subtitle": "Reprenez le dossier de travail issu de S21",
+    "kicker": "PRÉPARER",
+    "points": [
+      "Vérifiez le chemin de la racine dans VS Code.",
+      "Retrouvez README.md, 06-workflows et 07-portfolio.",
+      "Notez les changements déjà présents.",
+      "Ouvrez le projet local avant de le modifier."
+    ],
+    "notes": [
+      "Conserver la source d’origine. Utiliser une copie dédiée au travail S22. Pour le cas de remplacement, les preuves et workflows se trouvent hors de projet-exercice.",
+      "Exécuter git rev-parse --show-toplevel et git status si un dépôt existe. Comparer le chemin affiché à la racine attendue.",
+      "Si un dépôt parent existe ou si l’index contient d’autres changements, demander au formateur comment préserver cet état. Ne pas le vider."
+    ],
+    "source": [
+      "https://github.com/elhisse-CLPrepas/challenge-01-juin-2026/blob/main/05-PROGRAMME-PEDAGOGIQUE/MODULE-06/01-SEANCES/pack-documentaire-seance-22-v1-a-valider/01-support-formateur-seance-22-v1-a-valider.md"
+    ],
+    "kind": "points",
+    "code": "git rev-parse --show-toplevel\ngit status --short"
+  },
+  {
+    "title": "Repérez quatre zones de VS Code",
+    "subtitle": "Un geste concret dans chaque zone",
+    "kicker": "PRENDRE EN MAIN",
+    "points": [
+      "Explorateur : retrouvez README.md.",
+      "Recherche : trouvez le nom du projet.",
+      "Aperçu Markdown : lisez le README comme un visiteur.",
+      "Terminal : vérifiez le dossier avant une commande."
+    ],
+    "notes": [
+      "Montrer la racine dans l’explorateur. Faire ouvrir le README puis son aperçu Markdown.",
+      "Demander une recherche dans le dossier, pas sur toute la machine.",
+      "Séparer clairement la conversation Codex du terminal. Un prompt n’est pas une commande shell."
+    ],
+    "source": [
+      "https://github.com/elhisse-CLPrepas/challenge-01-juin-2026/blob/main/05-PROGRAMME-PEDAGOGIQUE/MODULE-06/01-SEANCES/pack-documentaire-seance-22-v1-a-valider/01-support-formateur-seance-22-v1-a-valider.md"
+    ],
+    "kind": "vscode"
+  },
+  {
+    "title": "La mission porte sur README.md",
+    "subtitle": "Expliquez ce qui existe dans votre copie",
+    "kicker": "CADRER",
+    "points": [
+      "Objectif du projet et public concerné.",
+      "Structure utile du dossier.",
+      "Lancement local réellement disponible.",
+      "Tests disponibles et limites connues."
+    ],
+    "notes": [
+      "Périmètre : seul README.md change dans le projet support.",
+      "Préserver le code, les données, les images, le manifeste et le service worker. Les preuves de l’atelier restent séparées du commit README.",
+      "Si une commande ou une fonction manque dans le projet, le README doit le dire. Ne pas lui attribuer une fonction inventée."
+    ],
+    "source": [
+      "https://github.com/elhisse-CLPrepas/challenge-01-juin-2026/blob/main/05-PROGRAMME-PEDAGOGIQUE/MODULE-06/01-SEANCES/pack-documentaire-seance-22-v1-a-valider/01-support-formateur-seance-22-v1-a-valider.md"
+    ],
+    "kind": "points"
+  },
+  {
+    "title": "Écrivez une demande vérifiable",
+    "subtitle": "Quatre rubriques pour guider l’assistant",
+    "kicker": "PROMPT",
+    "points": [
+      "Objectif : clarifier le README.",
+      "Contexte : copie S21 et fichiers pertinents.",
+      "Contraintes : modifier uniquement README.md.",
+      "Fini lorsque : un tiers peut lancer et contrôler le projet."
+    ],
+    "notes": [
+      "Faire reformuler le résultat attendu par un candidat.",
+      "La précision du critère de fin permet de relire le résultat. Éviter « améliore tout ».",
+      "Demander un diagnostic et un plan avant la modification. La décision humaine intervient sur le plan concret."
+    ],
+    "source": [
+      "https://github.com/elhisse-CLPrepas/challenge-01-juin-2026/blob/main/05-PROGRAMME-PEDAGOGIQUE/MODULE-06/01-SEANCES/pack-documentaire-seance-22-v1-a-valider/01-support-formateur-seance-22-v1-a-valider.md"
+    ],
+    "kind": "prompt"
+  },
+  {
+    "title": "Commencez par une lecture seule",
+    "subtitle": "L’assistant décrit les faits avant de proposer une action",
+    "kicker": "DIAGNOSTIQUER",
+    "points": [
+      "Identifier les fichiers effectivement présents.",
+      "Lire le README et le mode de lancement.",
+      "Repérer les tests et les limites.",
+      "Séparer un fait observé d’une information manquante."
+    ],
+    "notes": [
+      "Prompt : Lis cette copie sans la modifier. Résume son objectif, son lancement, ses tests et les informations à confirmer.",
+      "Contrôler le résumé avec l’explorateur et le contenu réel.",
+      "Le diagnostic ne doit ni installer des outils ni réorganiser les dossiers."
+    ],
+    "source": [
+      "https://github.com/elhisse-CLPrepas/challenge-01-juin-2026/blob/main/05-PROGRAMME-PEDAGOGIQUE/MODULE-06/01-SEANCES/pack-documentaire-seance-22-v1-a-valider/01-support-formateur-seance-22-v1-a-valider.md"
+    ],
+    "kind": "points"
+  },
+  {
+    "title": "Approuvez un plan limité",
+    "subtitle": "La proposition doit annoncer son seul fichier cible",
+    "kicker": "DÉCIDER",
+    "points": [
+      "Le plan nomme README.md.",
+      "Chaque ajout correspond à un élément vérifiable.",
+      "Le plan précise les contrôles à effectuer.",
+      "L’accord du formateur autorise la modification."
+    ],
+    "notes": [
+      "Demander : que va changer l’assistant et comment le vérifierons-nous ?",
+      "Si le plan touche un autre fichier, demander un plan corrigé avant exécution.",
+      "Le formateur approuve le plan avant la modification. Il relit ensuite le diff avant l’indexation, puis autorise le commit après les contrôles."
+    ],
+    "source": [
+      "https://github.com/elhisse-CLPrepas/challenge-01-juin-2026/blob/main/05-PROGRAMME-PEDAGOGIQUE/MODULE-06/01-SEANCES/pack-documentaire-seance-22-v1-a-valider/01-support-formateur-seance-22-v1-a-valider.md"
+    ],
+    "kind": "points"
+  },
+  {
+    "title": "Un README plus facile à reprendre",
+    "subtitle": "Exemple pédagogique à adapter aux fichiers réellement présents",
+    "kicker": "COMPARER",
+    "points": [
+      "Avant : le lancement et les contrôles sont imprécis.",
+      "Après : le dossier, l’action et le résultat attendu sont nommés.",
+      "Chaque commande doit correspondre à ce projet."
+    ],
+    "notes": [
+      "Extraits du cas fictif de remplacement « Mon atelier numérique ». Le corrigé complet accompagne le pack.",
+      "Le cas propose trois habitudes : nommer, relire et prouver. Le bouton affiche ou masque un conseil.",
+      "Ce cas est distinct de la PWA Module 05. Le candidat disposant de sa copie S21 travaille dans celle-ci.",
+      "La commande py suppose le lanceur Python Windows. La variante python figure dans le corrigé.",
+      "Les résultats indiqués dans le corrigé sont attendus. Les observations réelles restent à renseigner."
+    ],
+    "source": [
+      "https://github.com/elhisse-CLPrepas/challenge-01-juin-2026/blob/main/05-PROGRAMME-PEDAGOGIQUE/MODULE-06/01-SEANCES/pack-documentaire-seance-22-v1-a-valider/01-support-formateur-seance-22-v1-a-valider.md"
+    ],
+    "kind": "comparison",
+    "before": "Mon atelier numérique\n\nMini-site de démonstration LN-IA.\n\nTrois habitudes de travail.\nUn conseil à la demande.",
+    "after": "Mon atelier numérique\n\nOuvrir la racine projet-exercice.\npy -m http.server 8000 --bind 127.0.0.1\n\nOuvrir http://127.0.0.1:8000/\nTester « Afficher un conseil ».\nRenseigner le résultat observé."
+  },
+  {
+    "title": "Lisez ce qui a changé",
+    "subtitle": "Le diff permet de relier votre intention à chaque ligne",
+    "kicker": "CONTRÔLER",
+    "points": [
+      "Repérez les lignes supprimées et ajoutées.",
+      "Reliez chaque ajout au plan approuvé.",
+      "Vérifiez que README.md est le seul fichier ciblé.",
+      "Un fichier non suivi peut manquer dans le diff."
+    ],
+    "notes": [
+      "Git diff montre les différences non indexées de fichiers suivis. Un README nouveau et non suivi n’y apparaît pas comme une modification habituelle.",
+      "Toujours compléter le diff par git status. Pour l’exercice sur copie neuve, une version de départ du README doit exister dans Git.",
+      "Ne pas conclure « aucun changement » seulement parce que git diff est vide. Le formateur valide le diff avant la préparation du commit."
+    ],
+    "source": [
+      "https://github.com/elhisse-CLPrepas/challenge-01-juin-2026/blob/main/05-PROGRAMME-PEDAGOGIQUE/MODULE-06/01-SEANCES/pack-documentaire-seance-22-v1-a-valider/01-support-formateur-seance-22-v1-a-valider.md"
+    ],
+    "kind": "code",
+    "code": "git status --short\ngit diff -- README.md"
+  },
+  {
+    "title": "Testez avant puis après",
+    "subtitle": "Renseignez ce que vous observez réellement",
+    "kicker": "VÉRIFIER",
+    "points": [
+      "La page locale s’ouvre depuis le chemin annoncé.",
+      "Les liens du README mènent aux bonnes cibles.",
+      "Les commandes correspondent aux outils disponibles.",
+      "Chaque contrôle reçoit un résultat et une observation."
+    ],
+    "notes": [
+      "Trois résultats possibles : RÉUSSI, ÉCHEC, NON TESTÉ.",
+      "Le test avant établit l’état de départ. Le test après vérifie que la documentation décrit encore le projet et que la PWA fonctionne.",
+      "Écrire une observation précise : adresse ouverte, lien testé, message affiché. Ne pas déclarer une installation ou un mode hors ligne testé si cela n’a pas été fait."
+    ],
+    "source": [
+      "https://github.com/elhisse-CLPrepas/challenge-01-juin-2026/blob/main/05-PROGRAMME-PEDAGOGIQUE/MODULE-06/01-SEANCES/pack-documentaire-seance-22-v1-a-valider/01-support-formateur-seance-22-v1-a-valider.md"
+    ],
+    "kind": "tests"
+  },
+  {
+    "title": "Git distingue trois états",
+    "subtitle": "Enregistrer le fichier et créer un commit sont deux actions différentes",
+    "kicker": "GIT LOCAL",
+    "points": [
+      "Dossier de travail : la version que vous éditez.",
+      "Index : la version sélectionnée pour le commit.",
+      "Commit : une version conservée dans l’historique local."
+    ],
+    "notes": [
+      "Montrer le passage dossier de travail vers index par git add -- README.md.",
+      "Montrer le passage index vers historique par git commit.",
+      "Si le README est modifié après git add, il existe une différence entre le dossier de travail et l’index. Relire puis sélectionner à nouveau la version voulue."
+    ],
+    "source": [
+      "https://github.com/elhisse-CLPrepas/challenge-01-juin-2026/blob/main/05-PROGRAMME-PEDAGOGIQUE/MODULE-06/01-SEANCES/pack-documentaire-seance-22-v1-a-valider/01-support-formateur-seance-22-v1-a-valider.md"
+    ],
+    "kind": "gitflow"
+  },
+  {
+    "title": "Préparez une version de départ",
+    "subtitle": "Ce contrôle précède la modification du README sur une copie neuve",
+    "kicker": "GIT LOCAL",
+    "points": [
+      "Dépôt existant : préserver son historique et son index.",
+      "Copie sans dépôt : vérifier la racine et le dépôt parent.",
+      "Créer une base locale limitée avec le formateur.",
+      "Puis seulement réaliser la modification S22."
+    ],
+    "notes": [
+      "Le formateur prépare le point de départ avant la démonstration afin que git diff montre l’avant/après du README.",
+      "Dans une copie neuve sans dépôt parent : contrôler les fichiers et .gitignore, puis git init, git add -- README.md, git diff --staged et un commit initial limité au README.",
+      "Ce premier commit est la base pédagogique. Le commit S22 suivant conserve l’amélioration. Si la base manque après modification, ne pas inventer un historique. Signaler la limite.",
+      "Lire git status --short et git diff --staged avant toute nouvelle indexation. Si d’autres fichiers sont déjà indexés, conserver cet état et solliciter le formateur."
+    ],
+    "source": [
+      "https://github.com/elhisse-CLPrepas/challenge-01-juin-2026/blob/main/05-PROGRAMME-PEDAGOGIQUE/MODULE-06/01-SEANCES/pack-documentaire-seance-22-v1-a-valider/01-support-formateur-seance-22-v1-a-valider.md"
+    ],
+    "kind": "baseline"
+  },
+  {
+    "title": "Sélectionnez puis relisez l’index",
+    "subtitle": "Le prochain commit porte sur tout le contenu indexé",
+    "kicker": "GIT LOCAL",
+    "points": [
+      "Sélectionnez explicitement README.md.",
+      "Relisez la liste complète des fichiers indexés.",
+      "Relisez toutes les différences indexées.",
+      "Si un autre fichier apparaît, arrêtez le commit."
+    ],
+    "notes": [
+      "Un git add -- README.md ne retire pas les fichiers précédemment indexés.",
+      "Git diff --staged doit être global afin de voir tout ce que contiendrait le commit.",
+      "Faire expliquer le choix des lignes. Ne pas utiliser git add . pour cette mission.",
+      "Si l’index contient des travaux antérieurs, le formateur choisit comment les préserver. Le candidat ne les désindexe pas mécaniquement."
+    ],
+    "source": [
+      "https://github.com/elhisse-CLPrepas/challenge-01-juin-2026/blob/main/05-PROGRAMME-PEDAGOGIQUE/MODULE-06/01-SEANCES/pack-documentaire-seance-22-v1-a-valider/01-support-formateur-seance-22-v1-a-valider.md"
+    ],
+    "kind": "code",
+    "code": "git add -- README.md\ngit status --short\ngit diff --staged --name-only\ngit diff --staged"
+  },
+  {
+    "title": "Créez un commit que vous pouvez expliquer",
+    "subtitle": "Après les tests, la relecture et l’accord du formateur",
+    "kicker": "GIT LOCAL",
+    "points": [
+      "Donnez un message qui décrit le changement.",
+      "Contrôlez le commit réellement créé.",
+      "Notez son identifiant dans la preuve.",
+      "Vérifiez l’état final du dossier."
+    ],
+    "notes": [
+      "La commande peut échouer si l’identité Git n’est pas configurée. Faire compléter la configuration locale par le candidat sans utiliser une identité fictive à sa place.",
+      "Git show --stat HEAD permet d’examiner les fichiers du dernier commit. Git show HEAD -- README.md permet une lecture plus détaillée si nécessaire.",
+      "Le commit reste local. Aucun dépôt distant n’est nécessaire au socle de S22."
+    ],
+    "source": [
+      "https://github.com/elhisse-CLPrepas/challenge-01-juin-2026/blob/main/05-PROGRAMME-PEDAGOGIQUE/MODULE-06/01-SEANCES/pack-documentaire-seance-22-v1-a-valider/01-support-formateur-seance-22-v1-a-valider.md"
+    ],
+    "kind": "code",
+    "code": "git commit -m \"docs: clarifier le README\"\ngit log -1 --oneline\ngit show --stat HEAD\ngit status --short"
+  },
+  {
+    "title": "À vous : clarifiez votre README",
+    "subtitle": "20 minutes de production puis contrôles guidés",
+    "kicker": "ATELIER",
+    "points": [
+      "Reprenez la copie et la version de départ.",
+      "Faites lire le projet puis approuvez un plan.",
+      "Modifiez uniquement README.md.",
+      "Comparez, testez puis préparez la trace."
+    ],
+    "notes": [
+      "Livrables : README modifié, prompt utilisé, plan approuvé, observations de tests et diff lisible.",
+      "Laisser 12 minutes pour produire puis 8 minutes pour une première relecture. La phase Git suit avec le groupe.",
+      "Critère : un autre candidat comprend le lancement et les contrôles sans explication orale supplémentaire.",
+      "Le modèle de README fourni est une aide. Le candidat conserve les informations vraies de son propre projet."
+    ],
+    "source": [
+      "https://github.com/elhisse-CLPrepas/challenge-01-juin-2026/blob/main/05-PROGRAMME-PEDAGOGIQUE/MODULE-06/01-SEANCES/pack-documentaire-seance-22-v1-a-valider/01-support-formateur-seance-22-v1-a-valider.md"
+    ],
+    "kind": "exercise"
+  },
+  {
+    "title": "Conservez une preuve 22 lisible",
+    "subtitle": "Le lecteur doit pouvoir distinguer action, résultat et décision",
+    "kicker": "DOCUMENTER",
+    "points": [
+      "Copie utilisée, objectif et fichier autorisé.",
+      "Prompt, plan et accord reçu.",
+      "Avant/après, diff et résultats des tests.",
+      "Commit réel ou cause de non-réalisation.",
+      "Rapport après action et décision du formateur."
+    ],
+    "notes": [
+      "Classer la preuve dans 07-portfolio et les documents de workflow dans 06-workflows selon la convention du module.",
+      "Écrire le SHA réel, pas une valeur d’exemple. Une capture complète le texte sans le remplacer.",
+      "Les documents de preuve ne font pas partie du commit limité au README. Leur suivi éventuel constitue une action séparée.",
+      "Conserver les statuts RÉUSSI, ÉCHEC, NON TESTÉ et À RELIRE selon les observations."
+    ],
+    "source": [
+      "https://github.com/elhisse-CLPrepas/challenge-01-juin-2026/blob/main/05-PROGRAMME-PEDAGOGIQUE/MODULE-06/01-SEANCES/pack-documentaire-seance-22-v1-a-valider/01-support-formateur-seance-22-v1-a-valider.md"
+    ],
+    "kind": "proof"
+  },
+  {
+    "title": "Relisez en binôme",
+    "subtitle": "Une autre personne vérifie que votre trace suffit",
+    "kicker": "RELIRE",
+    "points": [
+      "Peut-elle lancer le projet avec votre README ?",
+      "Retrouve-t-elle le changement annoncé dans le diff ?",
+      "Comprend-elle les résultats des tests ?",
+      "Retrouve-t-elle le commit ou le blocage ?"
+    ],
+    "notes": [
+      "Chaque binôme échange les rôles auteur et relecteur.",
+      "Retour attendu : un point vérifié, une information manquante et une correction proposée si nécessaire.",
+      "Le formateur décide : validé, à compléter ou à revoir. La grille est qualitative, sans note sur 100.",
+      "Un brouillon prêt pour relecture n’est pas automatiquement validé."
+    ],
+    "source": [
+      "https://github.com/elhisse-CLPrepas/challenge-01-juin-2026/blob/main/05-PROGRAMME-PEDAGOGIQUE/MODULE-06/01-SEANCES/pack-documentaire-seance-22-v1-a-valider/01-support-formateur-seance-22-v1-a-valider.md"
+    ],
+    "kind": "review"
+  },
+  {
+    "title": "Poursuivez avec un parcours de secours",
+    "subtitle": "Le contrôle reste possible quand un outil manque",
+    "kicker": "DÉBLOQUER",
+    "points": [
+      "Codex indisponible : lisez et modifiez manuellement.",
+      "Git indisponible : conservez les versions avant/après.",
+      "Test impossible : indiquez NON TESTÉ et sa cause.",
+      "Index inattendu : préservez-le et appelez le formateur."
+    ],
+    "notes": [
+      "Noter NON EXÉCUTÉ AVEC CODEX si l’assistant n’a pas fonctionné.",
+      "Sans Git, aucun commit n’est revendiqué. Comparer les deux fichiers et prévoir la reprise.",
+      "Aucune réinstallation précipitée ni commande destructive pendant la démonstration.",
+      "La reprise doit porter sur le blocage réel. Les 30 minutes supplémentaires peuvent être utilisées ici."
+    ],
+    "source": [
+      "https://github.com/elhisse-CLPrepas/challenge-01-juin-2026/blob/main/05-PROGRAMME-PEDAGOGIQUE/MODULE-06/01-SEANCES/pack-documentaire-seance-22-v1-a-valider/01-support-formateur-seance-22-v1-a-valider.md"
+    ],
+    "kind": "fallback"
+  },
+  {
+    "title": "Préparez la suite vers S23",
+    "subtitle": "À partir du dépôt local contrôlé",
+    "kicker": "TRANSMETTRE",
+    "points": [
+      "Rassemblez README, preuve 22 et rapport.",
+      "Contrôlez les données qui pourraient être partagées.",
+      "Notez le besoin éventuel de dépôt distant.",
+      "S23 approfondira Git et GitHub dans le périmètre autorisé."
+    ],
+    "notes": [
+      "Date source automne : vendredi 11 décembre 2026. Horaire à préciser.",
+      "La source du 17 août autorisait une extension distante. Cette séance conserve le socle local confirmé par le relais S21 de décembre.",
+      "Un push et une publication GitHub Pages correspondent à des actions différentes. Elles nécessitent un périmètre de partage défini."
+    ],
+    "source": [
+      "https://github.com/elhisse-CLPrepas/challenge-01-juin-2026/blob/main/05-PROGRAMME-PEDAGOGIQUE/MODULE-06/01-SEANCES/pack-documentaire-seance-22-v1-a-valider/01-support-formateur-seance-22-v1-a-valider.md",
+      "Pack Atelier S21 LN-IA, 2 décembre 2026, ressources/S21-Relais-S22.md"
+    ],
+    "kind": "next"
+  },
+  {
+    "title": "Expliquez votre production en une minute",
+    "subtitle": "Le formateur juge le résultat à partir des pièces présentées",
+    "kicker": "SYNTHÈSE",
+    "points": [
+      "Quel besoin avez-vous traité ?",
+      "Quel fichier avez-vous modifié ?",
+      "Quel contrôle avez-vous réellement exécuté ?",
+      "Quelle trace permet de retrouver le changement ?"
+    ],
+    "notes": [
+      "Faire répondre chaque candidat avec son dossier ouvert.",
+      "Question de contrôle : git diff vide signifie-t-il toujours aucun changement ? Réponse : non, examiner le statut, les fichiers non suivis et l’index.",
+      "Question de contrôle : git add -- README.md garantit-il un commit contenant seulement README.md ? Réponse : non, l’index peut déjà contenir d’autres fichiers.",
+      "Principe LN-IA : L’IA propose. L’humain contrôle. LN-IA valide."
+    ],
+    "source": [
+      "https://github.com/elhisse-CLPrepas/challenge-01-juin-2026/blob/main/05-PROGRAMME-PEDAGOGIQUE/MODULE-06/01-SEANCES/pack-documentaire-seance-22-v1-a-valider/01-support-formateur-seance-22-v1-a-valider.md"
+    ],
+    "kind": "close"
+  }
+]

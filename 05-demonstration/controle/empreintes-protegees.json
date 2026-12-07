@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "protected": {
+    "AGENTS.md": "1e7acacda74844d738d853e3c4415f034b85ba1d812067bdb8a63200f01c63f5",
+    "css/styles.css": "f8b258d323485d4cda1ccc28f1d77d323fa47e1701d20086d5da3e33af976f5b",
+    "docs/fiche-projet.md": "a5230f78fba6cd1dd3e91af59a39e12ed96200723d53da5a0dfbcc8cac0776de",
+    "index.html": "aea784cf4fa563c1dd2107e13fd4e7b461318e1865a898ad4fbef3ccd9568f1a",
+    "js/app.js": "ea92842587be1e6b61c2d651cda41e26114f1351f461fc3b103361e74cec3840"
+  },
+  "readme_initial_sha256": "d9ec6cead88d6a9942119a0946cdd8391a993e1ad938acd5778b3b9e78d9b050"
+}
