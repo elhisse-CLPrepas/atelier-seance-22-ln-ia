@@ -4,7 +4,7 @@ root=Path.cwd();paths=[]
 for folder in ['01-presentation','02-formateur','03-candidat','04-prompts','05-demonstration','06-references','mini-site']:
  for p in (root/folder).rglob('*'):
   if p.is_file() and 'node_modules' not in p.parts:paths.append(p)
-paths += [root/name for name in ['README.md','NOTE-V2.md','COMMENCER-ICI.html','AGENTS.md','.github/workflows/pages.yml']]
+paths += [root/name for name in ['README.md','NOTE-V2.md','COMMENCER-ICI.html','AGENTS.md','.gitattributes','.github/workflows/pages.yml']]
 entries=[]
 for p in sorted(set(paths)):
  data=p.read_bytes();entries.append({'chemin':p.relative_to(root).as_posix(),'octets':len(data),'sha256':hashlib.sha256(data).hexdigest()})

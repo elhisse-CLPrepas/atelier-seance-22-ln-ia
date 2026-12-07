@@ -28,10 +28,22 @@ Build et check RÉUSSIS. 20 contrôles navigateur réussis ; 4 contrôles compl�
 
 Pas de défaut technique bloquant connu dans la recette exécutée. Mobile physique NON TESTÉ ; émulation 390 px réalisée. Les supports pédagogiques PPTX/PDF/Word originaux et leurs 24 textes sont conservés, avec correspondance de navigation dans NOTE-V2. Ils ne portent pas une validation automatique de l’interface V2.
 
-H3 est validé explicitement le 7 décembre 2026. Le pilote autorise le commit, le push et le déploiement de cette version. Le workflow Pages publie la V2, /v1/ et comparaison.html depuis le même dist après envoi sur main. Son résultat réel reste consultable dans les Actions du dépôt ; la vérification distante intervient après ce commit.
+H3 est validé explicitement le 7 décembre 2026. Le pilote autorise le commit, le push et le déploiement de cette version. Le workflow Pages publie la V2, /v1/ et comparaison.html depuis le même dist après envoi sur main. Déploiement RÉUSSI : workflow 47893029209, commit 3fd67bd2bed24e968d04d20868c6d1633ea8eb58. Sept contrôles publics ont réussi après publication (voir preuves-v2/resultats-deploiement.json).
 
 ## Retour et suite
 
 Référence initiale : 78d084f2bfe9ae8db75cb6e7a0e81eb0050db9b7. Retour sélectif après examen des changements ; aucun reset global. L’archive public/v1 reste figée et vérifiée.
 
 Après acceptation H3 et instruction de publication : relire l’index complet, conserver la modification concurrente du prompt hors du commit choisi, versionner les seuls fichiers autorisés, envoyer main, contrôler le workflow et les trois accès publics. Ne jamais déclarer une validation pédagogique absente.
+
+## Publication effectivement vérifiée — 7 décembre 2026
+
+- V2 : https://elhisse-clprepas.github.io/atelier-seance-22-ln-ia/ — HTTP 200, onze rubriques et statut H3 visibles.
+- V1 : https://elhisse-clprepas.github.io/atelier-seance-22-ln-ia/v1/ — HTTP 200, sept rubriques et bandeau de version conservée.
+- Comparaison : https://elhisse-clprepas.github.io/atelier-seance-22-ln-ia/comparaison.html — HTTP 200, accès aux deux versions testé.
+
+Les PDF V1/V2 et le README V2 sont accessibles. L’empreinte du CSS V1 distant correspond au manifeste. Captures : preuves-v2/public-V2.png et public-comparaison.png.
+
+Premier workflow 47892722984 en échec : normalisation Git des fins de ligne de l’archive. Correction dans .gitattributes, contrôle strict conservé et workflow 47893029209 réussi. Le commit fcd37db livre la refonte ; 3fd67bd corrige sa portabilité. La clôture documentaire consigne ces résultats sans modifier l’application.
+
+La seule modification locale extérieure à la livraison reste production-refonte-S22/02-PROMPT-MAITRE-PRODUCTION.md, préservée hors des commits de cette mission.

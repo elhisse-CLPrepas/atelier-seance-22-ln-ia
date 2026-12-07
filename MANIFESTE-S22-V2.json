@@ -8,6 +8,11 @@
   "perimetre": "Sources et livrables pédagogiques, mini-site hors node_modules, entrées et workflow ; preuves de recette et pilotage dans production-refonte-S22/suivi, hors de ce manifeste.",
   "fichiers": [
     {
+      "chemin": ".gitattributes",
+      "octets": 121,
+      "sha256": "976b1b8689c3f77b8dc2143f471dc5869ccca93554d530074ad814c172d91249"
+    },
+    {
       "chemin": ".github/workflows/pages.yml",
       "octets": 978,
       "sha256": "c8c96580ac3146bc953429c0c7c388be40f97eded8d2a33d3dcb28cbd9e12b5a"

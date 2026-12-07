@@ -39,3 +39,11 @@ La modification concurrente de 02-PROMPT-MAITRE-PRODUCTION.md reste hors du comm
 Premier envoi V2 : fcd37db9a282a25e03ec32612a204ffa79ab3f7b. Workflow 47892722984 : ÉCHEC au contrôle d’empreinte V1 du CSS. Cause observée : Git normalisait les fins de ligne de l’archive Windows lors de son enregistrement ; les octets obtenus sur Linux différaient du manifeste, sans changement de contenu fonctionnel.
 
 Correction : .gitattributes marque les deux arborescences V1 -text pour conserver leurs octets exacts. Réindexation des seules archives et vérification des blobs indexés contre toutes les empreintes du manifeste. Le contrôle d’intégrité reste strict ; aucune assertion n’est désactivée. La V1 publique reste disponible durant cette réparation.
+
+## Publication et contrôle distant — 7 décembre 2026
+
+Commit de refonte fcd37db, correctif de portabilité 3fd67bd. Workflow 47893029209 : build et deploy RÉUSSIS. Preuve : https://github.com/elhisse-CLPrepas/atelier-seance-22-ln-ia/actions/runs/47893029209.
+
+V2 principale, V1 sous /v1/, comparaison.html et ressources vérifiées sur le site public : sept contrôles RÉUSSIS. Résultats structurés dans preuves-v2/resultats-deploiement.json ; captures public-V2.png et public-comparaison.png. Le CSS V1 distant respecte exactement l’empreinte archivée.
+
+Le premier workflow 47892722984 a échoué sur les fins de ligne Git de l’archive ; .gitattributes conserve les octets des archives sur Windows/Linux. Aucune assertion d’intégrité n’a été neutralisée. Votre autorisation H3 couvre cette correction et sa publication. La modification concurrente du prompt maître reste hors commit.

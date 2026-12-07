@@ -26,3 +26,7 @@ Lot B effectivement réalisé par le coordinateur dans production-refonte-S22/ma
 H2 validé explicitement. Coordinateur propriétaire de src/main.js, pages.js, navigation.js, complements.js, style.css, data.js, tools/check.mjs et de la documentation. Missions C/D techniques réalisées en série par le coordinateur. Agent contenus_v2 : mission A de proposition pédagogique puis critique de la répartition, sans écriture de code, sans délégation et sans validation humaine. Les propositions ont été confrontées à la grille source : conservation des six critères plutôt que création d’une grille différente.
 
 Lots intégration, archive V1, comparaison, documentation et recette terminés pour examen H3. Attente de décision H3 ; aucun commit/push/déploiement de la refonte à ce stade.
+
+## Clôture après H3
+
+H3 validé par le pilote ; commit, push et publication autorisés puis réalisés. V2, V1 et comparaison vérifiées en ligne. Correction de portabilité archivée dans le journal. Livrable du support VALIDÉ PAR LE PILOTE ; aucune validation de travail candidat n’est déduite.

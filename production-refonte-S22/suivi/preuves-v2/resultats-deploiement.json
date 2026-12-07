@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-07T17:39:32.576Z",
+  "workflow": "https://github.com/elhisse-CLPrepas/atelier-seance-22-ln-ia/actions/runs/47893029209",
+  "commit": "3fd67bd2bed24e968d04d20868c6d1633ea8eb58",
+  "results": [
+    {
+      "url": "https://elhisse-clprepas.github.io/atelier-seance-22-ln-ia/",
+      "statut": "RÉUSSI",
+      "observation": "HTTP 200, onze rubriques et statut H3 visibles"
+    },
+    {
+      "url": "https://elhisse-clprepas.github.io/atelier-seance-22-ln-ia/v1/",
+      "statut": "RÉUSSI",
+      "observation": "HTTP 200, sept rubriques et bandeau V1 conservée"
+    },
+    {
+      "url": "https://elhisse-clprepas.github.io/atelier-seance-22-ln-ia/v1/assets/index-CNrKuX9d.css",
+      "statut": "RÉUSSI",
+      "observation": "Empreinte SHA-256 distante identique au manifeste V1"
+    },
+    {
+      "url": "https://elhisse-clprepas.github.io/atelier-seance-22-ln-ia/comparaison.html",
+      "statut": "RÉUSSI",
+      "observation": "HTTP 200, liens V1/V2 visibles ; entrée V2 portable opérationnelle"
+    },
+    {
+      "url": "https://elhisse-clprepas.github.io/atelier-seance-22-ln-ia/ressources/Atelier-S22-LN-IA.pdf",
+      "statut": "RÉUSSI",
+      "observation": "Ressource accessible HTTP 200"
+    },
+    {
+      "url": "https://elhisse-clprepas.github.io/atelier-seance-22-ln-ia/v1/ressources/Atelier-S22-LN-IA.pdf",
+      "statut": "RÉUSSI",
+      "observation": "Ressource accessible HTTP 200"
+    },
+    {
+      "url": "https://elhisse-clprepas.github.io/atelier-seance-22-ln-ia/ressources/README-V2.md",
+      "statut": "RÉUSSI",
+      "observation": "Ressource accessible HTTP 200"
+    }
+  ]
+}
