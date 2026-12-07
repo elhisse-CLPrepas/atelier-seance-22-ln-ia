@@ -1,0 +1,17 @@
+[
+  {
+    "controle": "Ouverture indépendante du ZIP dossier-V2-essai-technique.zip",
+    "statut": "RÉUSSI",
+    "observé": "CRC valides, 7 entrées exactes, Markdown UTF-8 lisibles ; aucune entrée projet/capture"
+  },
+  {
+    "controle": "Ouverture indépendante du ZIP portable.zip",
+    "statut": "RÉUSSI",
+    "observé": "CRC valides, 7 entrées exactes, Markdown UTF-8 lisibles ; aucune entrée projet/capture"
+  },
+  {
+    "controle": "Schéma carnet, 24 vues et supports PPTX/PDF/Word originaux",
+    "statut": "RÉUSSI",
+    "observé": "Empreintes identiques au commit 78d084f ; aucune modification du texte pédagogique des supports"
+  }
+]

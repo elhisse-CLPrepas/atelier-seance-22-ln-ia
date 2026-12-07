@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-07T17:27:33.553Z",
+  "results": [
+    {
+      "controle": "24 captures de vues S22",
+      "statut": "RÉUSSI",
+      "observé": "24 vues capturées, pas de débordement horizontal à 1440 px"
+    },
+    {
+      "controle": "Lien d’évitement et focus clavier visible",
+      "statut": "RÉUSSI",
+      "observé": "Tab cible Aller au contenu, contour visible, Entrée cible main"
+    },
+    {
+      "controle": "Guide et corrigé consultables",
+      "statut": "RÉUSSI",
+      "observé": "README après et guide complet ouverts, sources S22 présentes"
+    },
+    {
+      "controle": "Copie de secours",
+      "statut": "RÉUSSI",
+      "observé": "Presse-papiers refusé : texte sélectionné et consigne Ctrl+C/Cmd+C"
+    }
+  ]
+}

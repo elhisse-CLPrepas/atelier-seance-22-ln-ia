@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-07T17:07:14.905Z",
+  "browser": "158.0.4370.61",
+  "viewportDesktop": "1440 × 1000",
+  "viewportMobile": "390 × 844",
+  "results": [
+    {
+      "name": "Onze rubriques dans l’ordre S21",
+      "status": "RÉUSSI"
+    },
+    {
+      "name": "Navigation onze rubriques et focus titre",
+      "status": "RÉUSSI"
+    },
+    {
+      "name": "Trois vues représentatives, notes et navigation clavier",
+      "status": "RÉUSSI"
+    },
+    {
+      "name": "Projection et sortie Échap",
+      "status": "RÉUSSI"
+    },
+    {
+      "name": "Saisie d’essai conservée pendant navigation sans écriture de stockage",
+      "status": "RÉUSSI"
+    },
+    {
+      "name": "Flashcard au clavier",
+      "status": "RÉUSSI"
+    },
+    {
+      "name": "Ancienne ancre atelier",
+      "status": "RÉUSSI"
+    },
+    {
+      "name": "Mobile 390 px, menu et absence de débordement",
+      "status": "RÉUSSI"
+    },
+    {
+      "name": "Ouverture directe file et ressources CSS/logo",
+      "status": "RÉUSSI"
+    },
+    {
+      "name": "Aucune erreur JavaScript",
+      "status": "RÉUSSI"
+    }
+  ]
+}

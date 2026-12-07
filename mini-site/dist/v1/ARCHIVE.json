@@ -1,0 +1,38 @@
+{
+  "version": "V1 — Version initiale",
+  "sourceCommit": "78d084f2bfe9ae8db75cb6e7a0e81eb0050db9b7",
+  "sourceHashes": {
+    "assets/index-CNrKuX9d.css": "7a3326acf2c722b6c48cbd01fd010eb39e8a0703be3a1da6feeec5353757a6d0",
+    "assets/index-DRxWnJ7I.js": "6911b195e409ec810701204b7243a1d340335fd250cf3d235e91630d0967a040",
+    "assets/logo-LN-IA.png": "c5deb19a2d80b8c53939844fbdcd3ed80ff5adcdd2f865e77f22ffa176e4c963",
+    "index.html": "7e17f9d49707e4012b28510cb6a64471af800acdcb1d5a36185415c0357bc038",
+    "ouvrir-sans-installation.html": "a259658c303ce5b67f728a10ba1dcedf5fc184d1e9ff012e462068044b361403",
+    "ressources/Atelier-S22-LN-IA.pdf": "8ef7f4e0881274125c0cf8de942b9741354cede129afc59eb5b3133f9d066ef8",
+    "ressources/Atelier-S22-LN-IA.pptx": "95d31845df89cdeae576fed0d8b452abba418233eff35e59b8ce35280e62d0cf",
+    "ressources/Checklist-grille-S22.md": "92675d098dc031890a688fe8ea8f6d7a3e8b4141b090eefeebbce2a1b81f0d48",
+    "ressources/Conducteur-S22.docx": "eb0c93620975c07771891a619d38443ccede05094cea7d92f8dd49baf9b39e04",
+    "ressources/Conducteur-S22.md": "93dc5b69fa419c05ba5b74c04e0da736bf2fa9f751e17ad717bc95b1b240fee5",
+    "ressources/Conducteur-S22.pdf": "a857b579d79dd557353efea0963eccd8173cc84dd7a487b627867d037a65d987",
+    "ressources/Corrige-S22.md": "84170f7b36626462c6119a28d25dc024b34a9a286948b704a3b3869fd9bf0b90",
+    "ressources/Demonstration-S22.zip": "62d3d135e05f42fdfd68bd0c2f79a10347456d0ae22944170bfcde220732a851",
+    "ressources/Fiche-candidat-S22.docx": "d84935cc9724eaf774dd535fb03a9ece35b8b9c1c7cb125733ce7e7d687920ad",
+    "ressources/Fiche-candidat-S22.md": "31bad275143e36edb6e94bbcfd2522b68fda3e62c3ab4afc4b43c84108a89df3",
+    "ressources/Fiche-candidat-S22.pdf": "8f5578b77e86cdeec87d6ac4d33c894376ed11c8b98bc304ce86f80593383786",
+    "ressources/Kit-candidat-S22.zip": "b082ced0b65dd5a613757dfa94332e0f653c86a53a0b2f289bfd9c40117b0d2f",
+    "ressources/PROMPT-MAITRE-S22.md": "089d8fbf0020fa61925cef22d9c9efb62e52147ad986d083b0fa500d35423120",
+    "ressources/Presentation-S22.md": "363ea85423dde2658b71ce9c7203f2178d2aae102dbd3ae93414a0bf5a839aea",
+    "ressources/Prompt-22-A-Lire-sans-modifier.md": "6b53c1ffa927f299162953922347680de0074b645522bfe076184123068c84a3",
+    "ressources/Prompt-22-B-Cadrer-et-planifier.md": "ab7668adeb7541b1ada6e6d2877c8eba075204ca20abecb106aed926b3df792e",
+    "ressources/Prompt-22-C-Appliquer-et-tester.md": "9a6472f346aed805ddba6ab923a2316f4c4b01cb4fcf2c7c915292d26e810d2d",
+    "ressources/Prompt-22-D-Proposer-des-consignes.md": "faf750e148ad784aec4357de8b3cb3c62f5a74ab798b48bf087cf631695365e1",
+    "ressources/Prompt-22-E-Rapporter-et-prouver.md": "82ad2b0469005294b812e728d7b59533f47d8492aaa1e1ca59d3090ed9f73b40",
+    "ressources/Prompt-22-F-Commit-local-controle.md": "dbc8fc34055d6cfc27e5e37d50913125dbde0d02a50abc05df438957ae795cff",
+    "ressources/Prompts-S22.md": "ffbcdadbbef41acbf9cc0b342d03c4dcf8a80c6e09aaa07ba5ec6c241297b170",
+    "ressources/SOURCES-ET-DECISIONS.md": "3eed040233d504347689b6ccfe2ebf5cf9daeedaa1428a1e7b7e36af344847b2"
+  },
+  "adaptations": [
+    "Bandeau de version et lien vers V2 dans les deux entrées HTML",
+    "Titre des entrées HTML préfixé V1"
+  ],
+  "carnet": "Même schéma V1 et même clé que V2 ; stockage navigateur partagé sur une même origine."
+}

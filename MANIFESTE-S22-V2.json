@@ -1,0 +1,876 @@
+{
+  "pack": "Atelier S22 LN-IA — mini-site V2 et archive V1",
+  "version": "2.0.0",
+  "date": "2026-12-07",
+  "statut": "VALIDÉ PAR LE PILOTE À H3 — PUBLICATION AUTORISÉE",
+  "referenceV1": "78d084f2bfe9ae8db75cb6e7a0e81eb0050db9b7",
+  "algorithme": "SHA-256 des octets du livrable local",
+  "perimetre": "Sources et livrables pédagogiques, mini-site hors node_modules, entrées et workflow ; preuves de recette et pilotage dans production-refonte-S22/suivi, hors de ce manifeste.",
+  "fichiers": [
+    {
+      "chemin": ".github/workflows/pages.yml",
+      "octets": 978,
+      "sha256": "c8c96580ac3146bc953429c0c7c388be40f97eded8d2a33d3dcb28cbd9e12b5a"
+    },
+    {
+      "chemin": "01-presentation/Atelier-S22-LN-IA.pdf",
+      "octets": 370630,
+      "sha256": "8ef7f4e0881274125c0cf8de942b9741354cede129afc59eb5b3133f9d066ef8"
+    },
+    {
+      "chemin": "01-presentation/Atelier-S22-LN-IA.pptx",
+      "octets": 1804453,
+      "sha256": "95d31845df89cdeae576fed0d8b452abba418233eff35e59b8ce35280e62d0cf"
+    },
+    {
+      "chemin": "01-presentation/Presentation-S22.md",
+      "octets": 21659,
+      "sha256": "9404162a4b6518b4b8fa4c5c429fa24e7acd341b840d394f785ff72d7e6b46b9"
+    },
+    {
+      "chemin": "02-formateur/Conducteur-S22.docx",
+      "octets": 891904,
+      "sha256": "eb0c93620975c07771891a619d38443ccede05094cea7d92f8dd49baf9b39e04"
+    },
+    {
+      "chemin": "02-formateur/Conducteur-S22.md",
+      "octets": 16303,
+      "sha256": "ac8e8c164263e9478aab8346d6243eb7d4d2937a4d5457c132f5a4acec39dd28"
+    },
+    {
+      "chemin": "02-formateur/Conducteur-S22.pdf",
+      "octets": 230934,
+      "sha256": "a857b579d79dd557353efea0963eccd8173cc84dd7a487b627867d037a65d987"
+    },
+    {
+      "chemin": "02-formateur/Corrige-S22.md",
+      "octets": 3862,
+      "sha256": "8f05268c61e6a13b0206aeb3334223d50b2041184552df1392cf990da3dfccac"
+    },
+    {
+      "chemin": "03-candidat/Checklist-grille-S22.md",
+      "octets": 2465,
+      "sha256": "be09b78e15bb9e1ea1d19fbe41aa6adeec8dea8c7b07248fb165fdaf3df4bb4c"
+    },
+    {
+      "chemin": "03-candidat/Fiche-candidat-S22.docx",
+      "octets": 887348,
+      "sha256": "d84935cc9724eaf774dd535fb03a9ece35b8b9c1c7cb125733ce7e7d687920ad"
+    },
+    {
+      "chemin": "03-candidat/Fiche-candidat-S22.md",
+      "octets": 6774,
+      "sha256": "258aeb55fbb5bc85aa5aa94f46f988436340172e1b54eeb3152099bc06937660"
+    },
+    {
+      "chemin": "03-candidat/Fiche-candidat-S22.pdf",
+      "octets": 159125,
+      "sha256": "8f5578b77e86cdeec87d6ac4d33c894376ed11c8b98bc304ce86f80593383786"
+    },
+    {
+      "chemin": "03-candidat/mon-dossier-challenge-module06/06-workflows/dossier-atelier-vscode-codex.md",
+      "octets": 763,
+      "sha256": "ad6879bd835d075a5c678663f6760784de19c034e9573ed89f9fc5fb13f23de5"
+    },
+    {
+      "chemin": "03-candidat/mon-dossier-challenge-module06/06-workflows/journal-decisions.md",
+      "octets": 452,
+      "sha256": "333f90bbe5b571e57ad1af3a994d744e902f7829e1ab3b22070a09b87ad67490"
+    },
+    {
+      "chemin": "03-candidat/mon-dossier-challenge-module06/06-workflows/prompt-et-reponse-S22.md",
+      "octets": 763,
+      "sha256": "344aa4efcc22aea85823f2d48e41b5f5f9abf66eee788a67ce062df5aaa68c4c"
+    },
+    {
+      "chemin": "03-candidat/mon-dossier-challenge-module06/06-workflows/rapport-apres-action-S22.md",
+      "octets": 1089,
+      "sha256": "5fec7eeb19f4d4e3204034c3874c5f56a16a92a0304443c78161d3507677ec54"
+    },
+    {
+      "chemin": "03-candidat/mon-dossier-challenge-module06/07-portfolio/preuve-22-atelier-numerique.md",
+      "octets": 1784,
+      "sha256": "003fb5cb57c4d1d41b9c6648bf41eab862858c3a45109afde0928c6531c99260"
+    },
+    {
+      "chemin": "04-prompts/Prompt-22-A-Lire-sans-modifier.md",
+      "octets": 642,
+      "sha256": "e6cad2f5eadb4b8db7323bb81ee335f373ca6eb13ed45129a1ce3ce027ea34a4"
+    },
+    {
+      "chemin": "04-prompts/Prompt-22-B-Cadrer-et-planifier.md",
+      "octets": 757,
+      "sha256": "20b92f0fa6d86114516b4688caf9c309dfd48bd44705bc8c219ad6763ca4b932"
+    },
+    {
+      "chemin": "04-prompts/Prompt-22-C-Appliquer-et-tester.md",
+      "octets": 755,
+      "sha256": "63a4004a4a1f97ed0781951de881eb82cfb3014d354ec616690657df10a750ec"
+    },
+    {
+      "chemin": "04-prompts/Prompt-22-D-Proposer-des-consignes.md",
+      "octets": 627,
+      "sha256": "949ff6c50e9e65fe6f0ab12a4991ceb34ac985b1e9526373652e402c9ee4eeab"
+    },
+    {
+      "chemin": "04-prompts/Prompt-22-E-Rapporter-et-prouver.md",
+      "octets": 862,
+      "sha256": "927a74a8692d7af5f3a6c2f5755997fd315768261f614805cd066e271a7fcaa3"
+    },
+    {
+      "chemin": "04-prompts/Prompt-22-F-Commit-local-controle.md",
+      "octets": 1150,
+      "sha256": "d937f6c82f15cb1c08d47039ff510da2c7c37d361de362db5e73de8db19bd174"
+    },
+    {
+      "chemin": "04-prompts/PROMPT-MAITRE-S22.md",
+      "octets": 2108,
+      "sha256": "876edf1e885b2048e95f14132257e21b68728b674a622dfc45bc88c137347b44"
+    },
+    {
+      "chemin": "04-prompts/Prompts-S22.md",
+      "octets": 4889,
+      "sha256": "ab4185090563b446f4a17c7e1ba871e5df6ab31c634613a7d1f747fb9e8760ea"
+    },
+    {
+      "chemin": "05-demonstration/controle/empreintes-protegees.json",
+      "octets": 583,
+      "sha256": "14979b128ac004f21caa46e0f4f5f2c59f285116741137785ec8ca4ef41c4d04"
+    },
+    {
+      "chemin": "05-demonstration/controle/verifier_demo.py",
+      "octets": 4164,
+      "sha256": "2942cf8a0735f765cbe353f2b56eb99135ff72fd12eb203121fb139a923fb603"
+    },
+    {
+      "chemin": "05-demonstration/corrige/README-apres-corrige.md",
+      "octets": 2398,
+      "sha256": "8e4c1bdebcfedface042e6d7993d60fae243844cdcf9d0078fdbad59b078d84b"
+    },
+    {
+      "chemin": "05-demonstration/corrige/README-avant.md",
+      "octets": 296,
+      "sha256": "d9ec6cead88d6a9942119a0946cdd8391a993e1ad938acd5778b3b9e78d9b050"
+    },
+    {
+      "chemin": "05-demonstration/GUIDE-DEMO.md",
+      "octets": 7542,
+      "sha256": "a413639e4c8230161e1b727fea82650376d302f36941170e7d6e13c502078d42"
+    },
+    {
+      "chemin": "05-demonstration/projet-exercice/AGENTS.md",
+      "octets": 1980,
+      "sha256": "1e7acacda74844d738d853e3c4415f034b85ba1d812067bdb8a63200f01c63f5"
+    },
+    {
+      "chemin": "05-demonstration/projet-exercice/css/styles.css",
+      "octets": 3222,
+      "sha256": "f8b258d323485d4cda1ccc28f1d77d323fa47e1701d20086d5da3e33af976f5b"
+    },
+    {
+      "chemin": "05-demonstration/projet-exercice/docs/fiche-projet.md",
+      "octets": 2173,
+      "sha256": "a5230f78fba6cd1dd3e91af59a39e12ed96200723d53da5a0dfbcc8cac0776de"
+    },
+    {
+      "chemin": "05-demonstration/projet-exercice/index.html",
+      "octets": 2295,
+      "sha256": "aea784cf4fa563c1dd2107e13fd4e7b461318e1865a898ad4fbef3ccd9568f1a"
+    },
+    {
+      "chemin": "05-demonstration/projet-exercice/js/app.js",
+      "octets": 522,
+      "sha256": "ea92842587be1e6b61c2d651cda41e26114f1351f461fc3b103361e74cec3840"
+    },
+    {
+      "chemin": "05-demonstration/projet-exercice/README.md",
+      "octets": 296,
+      "sha256": "d9ec6cead88d6a9942119a0946cdd8391a993e1ad938acd5778b3b9e78d9b050"
+    },
+    {
+      "chemin": "06-references/cloture-S22-source-2026-08-15.md",
+      "octets": 1888,
+      "sha256": "1357d12529b23d03a7363f8ccd978d8041d72076fe5dff5749817c6b60eb3be1"
+    },
+    {
+      "chemin": "06-references/relais-S21-S22-source.md",
+      "octets": 879,
+      "sha256": "366afe62bfca73c59de3a5b5ccea75b82907f30de8619a3093bc97fb5243f26d"
+    },
+    {
+      "chemin": "06-references/SOURCES-ET-DECISIONS.md",
+      "octets": 4827,
+      "sha256": "643cec4ad2d457e68188d5899fe834434aa3ccf87940dae6f4a86813993e6d3b"
+    },
+    {
+      "chemin": "06-references/support-S22-source-2026-08-15.md",
+      "octets": 8658,
+      "sha256": "aa5dc38138d961c46a3af199a4e336d1e298301cc13d409d9a6a92dd2685a39b"
+    },
+    {
+      "chemin": "AGENTS.md",
+      "octets": 1364,
+      "sha256": "e2a74b2ef37e4337c8804be1f92564582e9aeab6452b1e2b49c6c8fa03da096f"
+    },
+    {
+      "chemin": "COMMENCER-ICI.html",
+      "octets": 2318,
+      "sha256": "4ab2d55464915231736afbf7363889a7b07b29ca4c8fd60ccfafd76cbfb3234a"
+    },
+    {
+      "chemin": "mini-site/dist/assets/index-D39NLcD7.css",
+      "octets": 21479,
+      "sha256": "b9d071bb5d68f718c558ab290d636808173181504d39c13634e9fccfb9885f10"
+    },
+    {
+      "chemin": "mini-site/dist/assets/index-RGYwthH2.js",
+      "octets": 88619,
+      "sha256": "cb6751676b9171fae24f8ae1f9dad3d7fe9d9f25192836c8a9b4774944e16a44"
+    },
+    {
+      "chemin": "mini-site/dist/assets/logo-LN-IA.png",
+      "octets": 856856,
+      "sha256": "c5deb19a2d80b8c53939844fbdcd3ed80ff5adcdd2f865e77f22ffa176e4c963"
+    },
+    {
+      "chemin": "mini-site/dist/comparaison.html",
+      "octets": 4760,
+      "sha256": "967fad2424639caa68cf6789421b9662098ca450f0165bc0c66319756613cdc1"
+    },
+    {
+      "chemin": "mini-site/dist/index.html",
+      "octets": 814,
+      "sha256": "62d47af289bcc29cf4077e74c4238a6b5d09f4f82508387d714eb7e5e00ec246"
+    },
+    {
+      "chemin": "mini-site/dist/ouvrir-sans-installation.html",
+      "octets": 110799,
+      "sha256": "0ea4bd9aaee3b0eb304580dacd8c8524a2259c1428b66631e9a38c0acb31df6f"
+    },
+    {
+      "chemin": "mini-site/dist/ressources/Atelier-S22-LN-IA.pdf",
+      "octets": 370630,
+      "sha256": "8ef7f4e0881274125c0cf8de942b9741354cede129afc59eb5b3133f9d066ef8"
+    },
+    {
+      "chemin": "mini-site/dist/ressources/Atelier-S22-LN-IA.pptx",
+      "octets": 1804453,
+      "sha256": "95d31845df89cdeae576fed0d8b452abba418233eff35e59b8ce35280e62d0cf"
+    },
+    {
+      "chemin": "mini-site/dist/ressources/Checklist-grille-S22.md",
+      "octets": 2465,
+      "sha256": "be09b78e15bb9e1ea1d19fbe41aa6adeec8dea8c7b07248fb165fdaf3df4bb4c"
+    },
+    {
+      "chemin": "mini-site/dist/ressources/Conducteur-S22.docx",
+      "octets": 891904,
+      "sha256": "eb0c93620975c07771891a619d38443ccede05094cea7d92f8dd49baf9b39e04"
+    },
+    {
+      "chemin": "mini-site/dist/ressources/Conducteur-S22.md",
+      "octets": 16303,
+      "sha256": "ac8e8c164263e9478aab8346d6243eb7d4d2937a4d5457c132f5a4acec39dd28"
+    },
+    {
+      "chemin": "mini-site/dist/ressources/Conducteur-S22.pdf",
+      "octets": 230934,
+      "sha256": "a857b579d79dd557353efea0963eccd8173cc84dd7a487b627867d037a65d987"
+    },
+    {
+      "chemin": "mini-site/dist/ressources/Corrige-S22.md",
+      "octets": 3862,
+      "sha256": "8f05268c61e6a13b0206aeb3334223d50b2041184552df1392cf990da3dfccac"
+    },
+    {
+      "chemin": "mini-site/dist/ressources/Demonstration-S22.zip",
+      "octets": 13209,
+      "sha256": "62d3d135e05f42fdfd68bd0c2f79a10347456d0ae22944170bfcde220732a851"
+    },
+    {
+      "chemin": "mini-site/dist/ressources/Fiche-candidat-S22.docx",
+      "octets": 887348,
+      "sha256": "d84935cc9724eaf774dd535fb03a9ece35b8b9c1c7cb125733ce7e7d687920ad"
+    },
+    {
+      "chemin": "mini-site/dist/ressources/Fiche-candidat-S22.md",
+      "octets": 6774,
+      "sha256": "258aeb55fbb5bc85aa5aa94f46f988436340172e1b54eeb3152099bc06937660"
+    },
+    {
+      "chemin": "mini-site/dist/ressources/Fiche-candidat-S22.pdf",
+      "octets": 159125,
+      "sha256": "8f5578b77e86cdeec87d6ac4d33c894376ed11c8b98bc304ce86f80593383786"
+    },
+    {
+      "chemin": "mini-site/dist/ressources/GUIDE-DEMO.md",
+      "octets": 7542,
+      "sha256": "a413639e4c8230161e1b727fea82650376d302f36941170e7d6e13c502078d42"
+    },
+    {
+      "chemin": "mini-site/dist/ressources/Kit-candidat-S22.zip",
+      "octets": 3781,
+      "sha256": "b082ced0b65dd5a613757dfa94332e0f653c86a53a0b2f289bfd9c40117b0d2f"
+    },
+    {
+      "chemin": "mini-site/dist/ressources/NOTE-V2.md",
+      "octets": 2819,
+      "sha256": "005f52d9a7e2ff767f15ad444b44f604eed0598342cc109d4e8f8cbbf1d2360f"
+    },
+    {
+      "chemin": "mini-site/dist/ressources/Presentation-S22.md",
+      "octets": 21659,
+      "sha256": "9404162a4b6518b4b8fa4c5c429fa24e7acd341b840d394f785ff72d7e6b46b9"
+    },
+    {
+      "chemin": "mini-site/dist/ressources/Prompt-22-A-Lire-sans-modifier.md",
+      "octets": 642,
+      "sha256": "e6cad2f5eadb4b8db7323bb81ee335f373ca6eb13ed45129a1ce3ce027ea34a4"
+    },
+    {
+      "chemin": "mini-site/dist/ressources/Prompt-22-B-Cadrer-et-planifier.md",
+      "octets": 757,
+      "sha256": "20b92f0fa6d86114516b4688caf9c309dfd48bd44705bc8c219ad6763ca4b932"
+    },
+    {
+      "chemin": "mini-site/dist/ressources/Prompt-22-C-Appliquer-et-tester.md",
+      "octets": 755,
+      "sha256": "63a4004a4a1f97ed0781951de881eb82cfb3014d354ec616690657df10a750ec"
+    },
+    {
+      "chemin": "mini-site/dist/ressources/Prompt-22-D-Proposer-des-consignes.md",
+      "octets": 627,
+      "sha256": "949ff6c50e9e65fe6f0ab12a4991ceb34ac985b1e9526373652e402c9ee4eeab"
+    },
+    {
+      "chemin": "mini-site/dist/ressources/Prompt-22-E-Rapporter-et-prouver.md",
+      "octets": 862,
+      "sha256": "927a74a8692d7af5f3a6c2f5755997fd315768261f614805cd066e271a7fcaa3"
+    },
+    {
+      "chemin": "mini-site/dist/ressources/Prompt-22-F-Commit-local-controle.md",
+      "octets": 1150,
+      "sha256": "d937f6c82f15cb1c08d47039ff510da2c7c37d361de362db5e73de8db19bd174"
+    },
+    {
+      "chemin": "mini-site/dist/ressources/PROMPT-MAITRE-S22.md",
+      "octets": 2108,
+      "sha256": "876edf1e885b2048e95f14132257e21b68728b674a622dfc45bc88c137347b44"
+    },
+    {
+      "chemin": "mini-site/dist/ressources/Prompts-S22.md",
+      "octets": 4889,
+      "sha256": "ab4185090563b446f4a17c7e1ba871e5df6ab31c634613a7d1f747fb9e8760ea"
+    },
+    {
+      "chemin": "mini-site/dist/ressources/README-V2.md",
+      "octets": 9192,
+      "sha256": "861de2ce98cc1ea2512df83165092aa0668cdbfa0189b576cbc55913894e0fbd"
+    },
+    {
+      "chemin": "mini-site/dist/ressources/SOURCES-ET-DECISIONS.md",
+      "octets": 4827,
+      "sha256": "643cec4ad2d457e68188d5899fe834434aa3ccf87940dae6f4a86813993e6d3b"
+    },
+    {
+      "chemin": "mini-site/dist/v1/ARCHIVE.json",
+      "octets": 3338,
+      "sha256": "52c8dc504cf22d5f90d8a8ab340c7eeefed0a9bba9c19df072d14855ad318940"
+    },
+    {
+      "chemin": "mini-site/dist/v1/assets/index-CNrKuX9d.css",
+      "octets": 14587,
+      "sha256": "7a3326acf2c722b6c48cbd01fd010eb39e8a0703be3a1da6feeec5353757a6d0"
+    },
+    {
+      "chemin": "mini-site/dist/v1/assets/index-DRxWnJ7I.js",
+      "octets": 63460,
+      "sha256": "6911b195e409ec810701204b7243a1d340335fd250cf3d235e91630d0967a040"
+    },
+    {
+      "chemin": "mini-site/dist/v1/assets/logo-LN-IA.png",
+      "octets": 856856,
+      "sha256": "c5deb19a2d80b8c53939844fbdcd3ed80ff5adcdd2f865e77f22ffa176e4c963"
+    },
+    {
+      "chemin": "mini-site/dist/v1/index.html",
+      "octets": 1362,
+      "sha256": "784d29bce55a33438a08712105c4a7243c9850a6b8a21f331de3ba0ebe41eab7"
+    },
+    {
+      "chemin": "mini-site/dist/v1/ouvrir-sans-installation.html",
+      "octets": 79316,
+      "sha256": "50ec63caace0ac26807e96c497595285ff855014a11d5c0989ea64b1c9ab394a"
+    },
+    {
+      "chemin": "mini-site/dist/v1/ressources/Atelier-S22-LN-IA.pdf",
+      "octets": 370630,
+      "sha256": "8ef7f4e0881274125c0cf8de942b9741354cede129afc59eb5b3133f9d066ef8"
+    },
+    {
+      "chemin": "mini-site/dist/v1/ressources/Atelier-S22-LN-IA.pptx",
+      "octets": 1804453,
+      "sha256": "95d31845df89cdeae576fed0d8b452abba418233eff35e59b8ce35280e62d0cf"
+    },
+    {
+      "chemin": "mini-site/dist/v1/ressources/Checklist-grille-S22.md",
+      "octets": 2513,
+      "sha256": "92675d098dc031890a688fe8ea8f6d7a3e8b4141b090eefeebbce2a1b81f0d48"
+    },
+    {
+      "chemin": "mini-site/dist/v1/ressources/Conducteur-S22.docx",
+      "octets": 891904,
+      "sha256": "eb0c93620975c07771891a619d38443ccede05094cea7d92f8dd49baf9b39e04"
+    },
+    {
+      "chemin": "mini-site/dist/v1/ressources/Conducteur-S22.md",
+      "octets": 16550,
+      "sha256": "93dc5b69fa419c05ba5b74c04e0da736bf2fa9f751e17ad717bc95b1b240fee5"
+    },
+    {
+      "chemin": "mini-site/dist/v1/ressources/Conducteur-S22.pdf",
+      "octets": 230934,
+      "sha256": "a857b579d79dd557353efea0963eccd8173cc84dd7a487b627867d037a65d987"
+    },
+    {
+      "chemin": "mini-site/dist/v1/ressources/Corrige-S22.md",
+      "octets": 3907,
+      "sha256": "84170f7b36626462c6119a28d25dc024b34a9a286948b704a3b3869fd9bf0b90"
+    },
+    {
+      "chemin": "mini-site/dist/v1/ressources/Demonstration-S22.zip",
+      "octets": 13209,
+      "sha256": "62d3d135e05f42fdfd68bd0c2f79a10347456d0ae22944170bfcde220732a851"
+    },
+    {
+      "chemin": "mini-site/dist/v1/ressources/Fiche-candidat-S22.docx",
+      "octets": 887348,
+      "sha256": "d84935cc9724eaf774dd535fb03a9ece35b8b9c1c7cb125733ce7e7d687920ad"
+    },
+    {
+      "chemin": "mini-site/dist/v1/ressources/Fiche-candidat-S22.md",
+      "octets": 6911,
+      "sha256": "31bad275143e36edb6e94bbcfd2522b68fda3e62c3ab4afc4b43c84108a89df3"
+    },
+    {
+      "chemin": "mini-site/dist/v1/ressources/Fiche-candidat-S22.pdf",
+      "octets": 159125,
+      "sha256": "8f5578b77e86cdeec87d6ac4d33c894376ed11c8b98bc304ce86f80593383786"
+    },
+    {
+      "chemin": "mini-site/dist/v1/ressources/Kit-candidat-S22.zip",
+      "octets": 3781,
+      "sha256": "b082ced0b65dd5a613757dfa94332e0f653c86a53a0b2f289bfd9c40117b0d2f"
+    },
+    {
+      "chemin": "mini-site/dist/v1/ressources/Presentation-S22.md",
+      "octets": 22274,
+      "sha256": "363ea85423dde2658b71ce9c7203f2178d2aae102dbd3ae93414a0bf5a839aea"
+    },
+    {
+      "chemin": "mini-site/dist/v1/ressources/Prompt-22-A-Lire-sans-modifier.md",
+      "octets": 654,
+      "sha256": "6b53c1ffa927f299162953922347680de0074b645522bfe076184123068c84a3"
+    },
+    {
+      "chemin": "mini-site/dist/v1/ressources/Prompt-22-B-Cadrer-et-planifier.md",
+      "octets": 773,
+      "sha256": "ab7668adeb7541b1ada6e6d2877c8eba075204ca20abecb106aed926b3df792e"
+    },
+    {
+      "chemin": "mini-site/dist/v1/ressources/Prompt-22-C-Appliquer-et-tester.md",
+      "octets": 769,
+      "sha256": "9a6472f346aed805ddba6ab923a2316f4c4b01cb4fcf2c7c915292d26e810d2d"
+    },
+    {
+      "chemin": "mini-site/dist/v1/ressources/Prompt-22-D-Proposer-des-consignes.md",
+      "octets": 639,
+      "sha256": "faf750e148ad784aec4357de8b3cb3c62f5a74ab798b48bf087cf631695365e1"
+    },
+    {
+      "chemin": "mini-site/dist/v1/ressources/Prompt-22-E-Rapporter-et-prouver.md",
+      "octets": 877,
+      "sha256": "82ad2b0469005294b812e728d7b59533f47d8492aaa1e1ca59d3090ed9f73b40"
+    },
+    {
+      "chemin": "mini-site/dist/v1/ressources/Prompt-22-F-Commit-local-controle.md",
+      "octets": 1169,
+      "sha256": "dbc8fc34055d6cfc27e5e37d50913125dbde0d02a50abc05df438957ae795cff"
+    },
+    {
+      "chemin": "mini-site/dist/v1/ressources/PROMPT-MAITRE-S22.md",
+      "octets": 2151,
+      "sha256": "089d8fbf0020fa61925cef22d9c9efb62e52147ad986d083b0fa500d35423120"
+    },
+    {
+      "chemin": "mini-site/dist/v1/ressources/Prompts-S22.md",
+      "octets": 4986,
+      "sha256": "ffbcdadbbef41acbf9cc0b342d03c4dcf8a80c6e09aaa07ba5ec6c241297b170"
+    },
+    {
+      "chemin": "mini-site/dist/v1/ressources/SOURCES-ET-DECISIONS.md",
+      "octets": 4900,
+      "sha256": "3eed040233d504347689b6ccfe2ebf5cf9daeedaa1428a1e7b7e36af344847b2"
+    },
+    {
+      "chemin": "mini-site/index.html",
+      "octets": 715,
+      "sha256": "7915a2422801e9532b4ad9564c5de989e4c9b913bbaab92611b77046d495f697"
+    },
+    {
+      "chemin": "mini-site/package-lock.json",
+      "octets": 36477,
+      "sha256": "35966ea1198470c891ab1830bfc20d2a48a7855f7006c2ad029f5a5e26f5c634"
+    },
+    {
+      "chemin": "mini-site/package.json",
+      "octets": 355,
+      "sha256": "f42cd1854effad4a5005e58ec3ba6d303a9c77a6ab449d912b6faa34c47e7611"
+    },
+    {
+      "chemin": "mini-site/public/assets/logo-LN-IA.png",
+      "octets": 856856,
+      "sha256": "c5deb19a2d80b8c53939844fbdcd3ed80ff5adcdd2f865e77f22ffa176e4c963"
+    },
+    {
+      "chemin": "mini-site/public/comparaison.html",
+      "octets": 4760,
+      "sha256": "967fad2424639caa68cf6789421b9662098ca450f0165bc0c66319756613cdc1"
+    },
+    {
+      "chemin": "mini-site/public/ressources/Atelier-S22-LN-IA.pdf",
+      "octets": 370630,
+      "sha256": "8ef7f4e0881274125c0cf8de942b9741354cede129afc59eb5b3133f9d066ef8"
+    },
+    {
+      "chemin": "mini-site/public/ressources/Atelier-S22-LN-IA.pptx",
+      "octets": 1804453,
+      "sha256": "95d31845df89cdeae576fed0d8b452abba418233eff35e59b8ce35280e62d0cf"
+    },
+    {
+      "chemin": "mini-site/public/ressources/Checklist-grille-S22.md",
+      "octets": 2465,
+      "sha256": "be09b78e15bb9e1ea1d19fbe41aa6adeec8dea8c7b07248fb165fdaf3df4bb4c"
+    },
+    {
+      "chemin": "mini-site/public/ressources/Conducteur-S22.docx",
+      "octets": 891904,
+      "sha256": "eb0c93620975c07771891a619d38443ccede05094cea7d92f8dd49baf9b39e04"
+    },
+    {
+      "chemin": "mini-site/public/ressources/Conducteur-S22.md",
+      "octets": 16303,
+      "sha256": "ac8e8c164263e9478aab8346d6243eb7d4d2937a4d5457c132f5a4acec39dd28"
+    },
+    {
+      "chemin": "mini-site/public/ressources/Conducteur-S22.pdf",
+      "octets": 230934,
+      "sha256": "a857b579d79dd557353efea0963eccd8173cc84dd7a487b627867d037a65d987"
+    },
+    {
+      "chemin": "mini-site/public/ressources/Corrige-S22.md",
+      "octets": 3862,
+      "sha256": "8f05268c61e6a13b0206aeb3334223d50b2041184552df1392cf990da3dfccac"
+    },
+    {
+      "chemin": "mini-site/public/ressources/Demonstration-S22.zip",
+      "octets": 13209,
+      "sha256": "62d3d135e05f42fdfd68bd0c2f79a10347456d0ae22944170bfcde220732a851"
+    },
+    {
+      "chemin": "mini-site/public/ressources/Fiche-candidat-S22.docx",
+      "octets": 887348,
+      "sha256": "d84935cc9724eaf774dd535fb03a9ece35b8b9c1c7cb125733ce7e7d687920ad"
+    },
+    {
+      "chemin": "mini-site/public/ressources/Fiche-candidat-S22.md",
+      "octets": 6774,
+      "sha256": "258aeb55fbb5bc85aa5aa94f46f988436340172e1b54eeb3152099bc06937660"
+    },
+    {
+      "chemin": "mini-site/public/ressources/Fiche-candidat-S22.pdf",
+      "octets": 159125,
+      "sha256": "8f5578b77e86cdeec87d6ac4d33c894376ed11c8b98bc304ce86f80593383786"
+    },
+    {
+      "chemin": "mini-site/public/ressources/GUIDE-DEMO.md",
+      "octets": 7542,
+      "sha256": "a413639e4c8230161e1b727fea82650376d302f36941170e7d6e13c502078d42"
+    },
+    {
+      "chemin": "mini-site/public/ressources/Kit-candidat-S22.zip",
+      "octets": 3781,
+      "sha256": "b082ced0b65dd5a613757dfa94332e0f653c86a53a0b2f289bfd9c40117b0d2f"
+    },
+    {
+      "chemin": "mini-site/public/ressources/NOTE-V2.md",
+      "octets": 2819,
+      "sha256": "005f52d9a7e2ff767f15ad444b44f604eed0598342cc109d4e8f8cbbf1d2360f"
+    },
+    {
+      "chemin": "mini-site/public/ressources/Presentation-S22.md",
+      "octets": 21659,
+      "sha256": "9404162a4b6518b4b8fa4c5c429fa24e7acd341b840d394f785ff72d7e6b46b9"
+    },
+    {
+      "chemin": "mini-site/public/ressources/Prompt-22-A-Lire-sans-modifier.md",
+      "octets": 642,
+      "sha256": "e6cad2f5eadb4b8db7323bb81ee335f373ca6eb13ed45129a1ce3ce027ea34a4"
+    },
+    {
+      "chemin": "mini-site/public/ressources/Prompt-22-B-Cadrer-et-planifier.md",
+      "octets": 757,
+      "sha256": "20b92f0fa6d86114516b4688caf9c309dfd48bd44705bc8c219ad6763ca4b932"
+    },
+    {
+      "chemin": "mini-site/public/ressources/Prompt-22-C-Appliquer-et-tester.md",
+      "octets": 755,
+      "sha256": "63a4004a4a1f97ed0781951de881eb82cfb3014d354ec616690657df10a750ec"
+    },
+    {
+      "chemin": "mini-site/public/ressources/Prompt-22-D-Proposer-des-consignes.md",
+      "octets": 627,
+      "sha256": "949ff6c50e9e65fe6f0ab12a4991ceb34ac985b1e9526373652e402c9ee4eeab"
+    },
+    {
+      "chemin": "mini-site/public/ressources/Prompt-22-E-Rapporter-et-prouver.md",
+      "octets": 862,
+      "sha256": "927a74a8692d7af5f3a6c2f5755997fd315768261f614805cd066e271a7fcaa3"
+    },
+    {
+      "chemin": "mini-site/public/ressources/Prompt-22-F-Commit-local-controle.md",
+      "octets": 1150,
+      "sha256": "d937f6c82f15cb1c08d47039ff510da2c7c37d361de362db5e73de8db19bd174"
+    },
+    {
+      "chemin": "mini-site/public/ressources/PROMPT-MAITRE-S22.md",
+      "octets": 2108,
+      "sha256": "876edf1e885b2048e95f14132257e21b68728b674a622dfc45bc88c137347b44"
+    },
+    {
+      "chemin": "mini-site/public/ressources/Prompts-S22.md",
+      "octets": 4889,
+      "sha256": "ab4185090563b446f4a17c7e1ba871e5df6ab31c634613a7d1f747fb9e8760ea"
+    },
+    {
+      "chemin": "mini-site/public/ressources/README-V2.md",
+      "octets": 9192,
+      "sha256": "861de2ce98cc1ea2512df83165092aa0668cdbfa0189b576cbc55913894e0fbd"
+    },
+    {
+      "chemin": "mini-site/public/ressources/SOURCES-ET-DECISIONS.md",
+      "octets": 4827,
+      "sha256": "643cec4ad2d457e68188d5899fe834434aa3ccf87940dae6f4a86813993e6d3b"
+    },
+    {
+      "chemin": "mini-site/public/v1/ARCHIVE.json",
+      "octets": 3338,
+      "sha256": "52c8dc504cf22d5f90d8a8ab340c7eeefed0a9bba9c19df072d14855ad318940"
+    },
+    {
+      "chemin": "mini-site/public/v1/assets/index-CNrKuX9d.css",
+      "octets": 14587,
+      "sha256": "7a3326acf2c722b6c48cbd01fd010eb39e8a0703be3a1da6feeec5353757a6d0"
+    },
+    {
+      "chemin": "mini-site/public/v1/assets/index-DRxWnJ7I.js",
+      "octets": 63460,
+      "sha256": "6911b195e409ec810701204b7243a1d340335fd250cf3d235e91630d0967a040"
+    },
+    {
+      "chemin": "mini-site/public/v1/assets/logo-LN-IA.png",
+      "octets": 856856,
+      "sha256": "c5deb19a2d80b8c53939844fbdcd3ed80ff5adcdd2f865e77f22ffa176e4c963"
+    },
+    {
+      "chemin": "mini-site/public/v1/index.html",
+      "octets": 1362,
+      "sha256": "784d29bce55a33438a08712105c4a7243c9850a6b8a21f331de3ba0ebe41eab7"
+    },
+    {
+      "chemin": "mini-site/public/v1/ouvrir-sans-installation.html",
+      "octets": 79316,
+      "sha256": "50ec63caace0ac26807e96c497595285ff855014a11d5c0989ea64b1c9ab394a"
+    },
+    {
+      "chemin": "mini-site/public/v1/ressources/Atelier-S22-LN-IA.pdf",
+      "octets": 370630,
+      "sha256": "8ef7f4e0881274125c0cf8de942b9741354cede129afc59eb5b3133f9d066ef8"
+    },
+    {
+      "chemin": "mini-site/public/v1/ressources/Atelier-S22-LN-IA.pptx",
+      "octets": 1804453,
+      "sha256": "95d31845df89cdeae576fed0d8b452abba418233eff35e59b8ce35280e62d0cf"
+    },
+    {
+      "chemin": "mini-site/public/v1/ressources/Checklist-grille-S22.md",
+      "octets": 2513,
+      "sha256": "92675d098dc031890a688fe8ea8f6d7a3e8b4141b090eefeebbce2a1b81f0d48"
+    },
+    {
+      "chemin": "mini-site/public/v1/ressources/Conducteur-S22.docx",
+      "octets": 891904,
+      "sha256": "eb0c93620975c07771891a619d38443ccede05094cea7d92f8dd49baf9b39e04"
+    },
+    {
+      "chemin": "mini-site/public/v1/ressources/Conducteur-S22.md",
+      "octets": 16550,
+      "sha256": "93dc5b69fa419c05ba5b74c04e0da736bf2fa9f751e17ad717bc95b1b240fee5"
+    },
+    {
+      "chemin": "mini-site/public/v1/ressources/Conducteur-S22.pdf",
+      "octets": 230934,
+      "sha256": "a857b579d79dd557353efea0963eccd8173cc84dd7a487b627867d037a65d987"
+    },
+    {
+      "chemin": "mini-site/public/v1/ressources/Corrige-S22.md",
+      "octets": 3907,
+      "sha256": "84170f7b36626462c6119a28d25dc024b34a9a286948b704a3b3869fd9bf0b90"
+    },
+    {
+      "chemin": "mini-site/public/v1/ressources/Demonstration-S22.zip",
+      "octets": 13209,
+      "sha256": "62d3d135e05f42fdfd68bd0c2f79a10347456d0ae22944170bfcde220732a851"
+    },
+    {
+      "chemin": "mini-site/public/v1/ressources/Fiche-candidat-S22.docx",
+      "octets": 887348,
+      "sha256": "d84935cc9724eaf774dd535fb03a9ece35b8b9c1c7cb125733ce7e7d687920ad"
+    },
+    {
+      "chemin": "mini-site/public/v1/ressources/Fiche-candidat-S22.md",
+      "octets": 6911,
+      "sha256": "31bad275143e36edb6e94bbcfd2522b68fda3e62c3ab4afc4b43c84108a89df3"
+    },
+    {
+      "chemin": "mini-site/public/v1/ressources/Fiche-candidat-S22.pdf",
+      "octets": 159125,
+      "sha256": "8f5578b77e86cdeec87d6ac4d33c894376ed11c8b98bc304ce86f80593383786"
+    },
+    {
+      "chemin": "mini-site/public/v1/ressources/Kit-candidat-S22.zip",
+      "octets": 3781,
+      "sha256": "b082ced0b65dd5a613757dfa94332e0f653c86a53a0b2f289bfd9c40117b0d2f"
+    },
+    {
+      "chemin": "mini-site/public/v1/ressources/Presentation-S22.md",
+      "octets": 22274,
+      "sha256": "363ea85423dde2658b71ce9c7203f2178d2aae102dbd3ae93414a0bf5a839aea"
+    },
+    {
+      "chemin": "mini-site/public/v1/ressources/Prompt-22-A-Lire-sans-modifier.md",
+      "octets": 654,
+      "sha256": "6b53c1ffa927f299162953922347680de0074b645522bfe076184123068c84a3"
+    },
+    {
+      "chemin": "mini-site/public/v1/ressources/Prompt-22-B-Cadrer-et-planifier.md",
+      "octets": 773,
+      "sha256": "ab7668adeb7541b1ada6e6d2877c8eba075204ca20abecb106aed926b3df792e"
+    },
+    {
+      "chemin": "mini-site/public/v1/ressources/Prompt-22-C-Appliquer-et-tester.md",
+      "octets": 769,
+      "sha256": "9a6472f346aed805ddba6ab923a2316f4c4b01cb4fcf2c7c915292d26e810d2d"
+    },
+    {
+      "chemin": "mini-site/public/v1/ressources/Prompt-22-D-Proposer-des-consignes.md",
+      "octets": 639,
+      "sha256": "faf750e148ad784aec4357de8b3cb3c62f5a74ab798b48bf087cf631695365e1"
+    },
+    {
+      "chemin": "mini-site/public/v1/ressources/Prompt-22-E-Rapporter-et-prouver.md",
+      "octets": 877,
+      "sha256": "82ad2b0469005294b812e728d7b59533f47d8492aaa1e1ca59d3090ed9f73b40"
+    },
+    {
+      "chemin": "mini-site/public/v1/ressources/Prompt-22-F-Commit-local-controle.md",
+      "octets": 1169,
+      "sha256": "dbc8fc34055d6cfc27e5e37d50913125dbde0d02a50abc05df438957ae795cff"
+    },
+    {
+      "chemin": "mini-site/public/v1/ressources/PROMPT-MAITRE-S22.md",
+      "octets": 2151,
+      "sha256": "089d8fbf0020fa61925cef22d9c9efb62e52147ad986d083b0fa500d35423120"
+    },
+    {
+      "chemin": "mini-site/public/v1/ressources/Prompts-S22.md",
+      "octets": 4986,
+      "sha256": "ffbcdadbbef41acbf9cc0b342d03c4dcf8a80c6e09aaa07ba5ec6c241297b170"
+    },
+    {
+      "chemin": "mini-site/public/v1/ressources/SOURCES-ET-DECISIONS.md",
+      "octets": 4900,
+      "sha256": "3eed040233d504347689b6ccfe2ebf5cf9daeedaa1428a1e7b7e36af344847b2"
+    },
+    {
+      "chemin": "mini-site/src/carnet.js",
+      "octets": 6170,
+      "sha256": "fd2fdb4914d02a682701c4bdfcf5f01239a7850cba3687a72a9baa064d797bdb"
+    },
+    {
+      "chemin": "mini-site/src/complements.js",
+      "octets": 2948,
+      "sha256": "0826f127b3e6d03d5037a54a701b9bbc225b6984d2ed94caea8650047fabe498"
+    },
+    {
+      "chemin": "mini-site/src/data.js",
+      "octets": 12322,
+      "sha256": "597fab0b132691735c23e0a4a8553578dfca7e82d0f50b7c924eaaa1d622df3a"
+    },
+    {
+      "chemin": "mini-site/src/diapositives.json",
+      "octets": 26755,
+      "sha256": "829a91adaee9b0ee9438b48f21afb9d7a33eef23f0125c713a1bfd52ce559875"
+    },
+    {
+      "chemin": "mini-site/src/main.js",
+      "octets": 9788,
+      "sha256": "ca130abdae614ede0a822ae1cf5edb72d737e789cfe07b2ffe439e7b6b6207a9"
+    },
+    {
+      "chemin": "mini-site/src/navigation.js",
+      "octets": 318,
+      "sha256": "879eb9db3ab394c8edede5f7c492f901c17d7e921dcaad10d1254a1fb5411b77"
+    },
+    {
+      "chemin": "mini-site/src/pages.js",
+      "octets": 23831,
+      "sha256": "2f1fc7d610938898c31c68545371d866889399e81cdac481afc3de5fb25c622b"
+    },
+    {
+      "chemin": "mini-site/src/style.css",
+      "octets": 24267,
+      "sha256": "3df66dd690c4efb524c51c040e05750c8bbc3664f9eb0135a5eebf88497b6958"
+    },
+    {
+      "chemin": "mini-site/src/zip.js",
+      "octets": 2684,
+      "sha256": "be9eb1a42b94745864aacaf9489260e8cb35fb6c59481bfced6d728a1c3ad117"
+    },
+    {
+      "chemin": "mini-site/tools/check.mjs",
+      "octets": 4134,
+      "sha256": "8a40eb3cd9ba6d86f75316c0a3ae8652237882353ef15db50b14e79c86fbfd40"
+    },
+    {
+      "chemin": "mini-site/tools/portable.mjs",
+      "octets": 1195,
+      "sha256": "0467b266c32f13ae7cb41498b2bd83c7d3f2f5d94c7ad2d96b494431e3329c4b"
+    },
+    {
+      "chemin": "mini-site/vite.config.js",
+      "octets": 121,
+      "sha256": "f9642fbf0ec3c2cded518e276e0b872e318a6011398505cd31b9ff4e29da6841"
+    },
+    {
+      "chemin": "NOTE-V2.md",
+      "octets": 2819,
+      "sha256": "005f52d9a7e2ff767f15ad444b44f604eed0598342cc109d4e8f8cbbf1d2360f"
+    },
+    {
+      "chemin": "README.md",
+      "octets": 9192,
+      "sha256": "861de2ce98cc1ea2512df83165092aa0668cdbfa0189b576cbc55913894e0fbd"
+    }
+  ]
+}

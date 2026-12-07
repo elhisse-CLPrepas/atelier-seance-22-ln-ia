@@ -1,0 +1,51 @@
+{
+  "schema": "ln-ia-s22-carnet",
+  "version": 1,
+  "carnet": {
+    "champs": {
+      "alias": "PORTABLE-RECETTE",
+      "date": "",
+      "projet": "",
+      "contexte": "",
+      "racine": "",
+      "etatInitial": "",
+      "objectif": "",
+      "perimetre": "",
+      "prompt": "",
+      "reponseV1": "",
+      "plan": "",
+      "accordPlan": "",
+      "correction": "",
+      "reponseV2": "",
+      "diff": "",
+      "testAvant": "",
+      "statutAvant": "NON TESTÉ",
+      "testApres": "",
+      "statutApres": "NON TESTÉ",
+      "testLiens": "",
+      "statutLiens": "NON TESTÉ",
+      "index": "",
+      "accordCommit": "",
+      "commit": "",
+      "messageCommit": "",
+      "statutCommit": "NON RÉALISÉ",
+      "etatFinal": "",
+      "journal": "",
+      "limites": "",
+      "relecture": "",
+      "decision": "À RELIRE",
+      "relecteur": "",
+      "suite": ""
+    },
+    "controles": {
+      "racine": false,
+      "reference": false,
+      "mission": false,
+      "diff": false,
+      "tests": false,
+      "index": false,
+      "git": false,
+      "preuve": false
+    }
+  }
+}

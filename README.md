@@ -1,4 +1,4 @@
-# Atelier S22 — LN-IA
+# Atelier S22 — LN-IA — Mini-site V2
 
 ## Manipuler dans l’atelier VS Code / Codex
 
@@ -10,14 +10,14 @@ Semaine 11 — Lundi 7 décembre 2026
 
 Prof. Abderrahman EL HISSE — LAB-NUMÉRIQUE-IA
 
-Version 1.0, préparée le 7 décembre 2026. Support à relire par le formateur. Durée : 90 minutes de socle et 30 minutes d’approfondissement facultatif. L’horaire de début n’est pas fixé dans les sources reprises.
+Version 2.0 du mini-site, préparée le 7 décembre 2026. Refonte du support validée par le pilote à H3 le 7 décembre 2026 ; décision pédagogique réservée au relecteur humain. Durée : 90 minutes de socle et 30 minutes d’approfondissement facultatif. L’horaire de début n’est pas fixé dans les sources reprises.
 
 ## Ouvrir le pack
 
 1. Décompressez le ZIP entier.
 2. Ouvrez COMMENCER-ICI.html dans Chrome, Edge ou Firefox.
-3. Choisissez Présentation pour projeter les 24 vues, ou Atelier guidé pour pratiquer.
-4. Utilisez Mon dossier pour conserver la demande, la réponse initiale, la correction et les résultats.
+3. Choisissez Présentation pour projeter les 24 vues, ou Méthode et Démonstration pour pratiquer.
+4. Utilisez Carnet d’essai pour conserver la demande, la réponse initiale, la correction et les résultats.
 5. Exportez votre dossier ZIP puis ouvrez-le pour relire les fichiers.
 
 Le mini-site de séance fonctionne en local sans installation après extraction. Son entrée directe est `mini-site/dist/ouvrir-sans-installation.html`. Conservez le dossier complet pour accéder aux documents et au logo.
@@ -98,13 +98,40 @@ Les horaires restent à préciser. Le calendrier est repris du relais S21 de dé
 
 [Rapport de vérification du pack](RAPPORT-VERIFICATION-S22.md)
 
-## Publication GitHub Pages
+## Production du support et exercice candidat
 
-Site : https://elhisse-clprepas.github.io/atelier-seance-22-ln-ia/
+La refonte du support concerne son interface, sa navigation, ses ressources et ses contrôles. Elle est distincte de l’exercice des participants, qui reste limité au README de leur propre copie pédagogique. Aucun projet personnel n’est modifié par la production du support.
 
-Rubriques : Vue d’ensemble, Présentation, Atelier guidé, Prompts, Mon dossier,
-Vérifier mes repères et Ressources.
+## Onze rubriques
 
-Le workflow `.github/workflows/pages.yml` construit et contrôle le mini-site
-avant chaque publication depuis `main`. Seul `mini-site/dist` est déployé.
-Le carnet reste local au navigateur. Le pack conserve son statut V1.0 à relire.
+Accueil ; Présentation ; Méthode ; Démonstration ; Carnet d’essai ; Prompts ; Flashcards ; Quiz ; Validation ; Portfolio ; Ressources.
+
+Méthode reprend le parcours de l’ancien Atelier guidé. Démonstration expose le cas fictif et son guide. Mon dossier devient Carnet d’essai ; la checklist et la décision humaine sont dans Validation, la préparation des cinq traces dans Portfolio. L’ancienne ancre `#atelier` reste compatible. Les 24 vues, leurs notes et les six prompts 22-A à 22-F sont conservés.
+
+La version du mini-site est V2 ; le schéma JSON du carnet reste V1 et sa clé de stockage reste `ln-ia-s22-carnet-v1`. Les sauvegardes existantes sont reprises sans migration de format. Les champs ne sont pas dupliqués entre les rubriques.
+
+## Versions et GitHub Pages
+
+Organisation demandée : **V2 — Atelier complet** à l’adresse principale ; **V1 — Version initiale** dans `/v1/`.
+
+- V2 : https://elhisse-clprepas.github.io/atelier-seance-22-ln-ia/
+- V1 : https://elhisse-clprepas.github.io/atelier-seance-22-ln-ia/v1/
+- Comparaison : https://elhisse-clprepas.github.io/atelier-seance-22-ln-ia/comparaison.html
+
+H3 est validé et la publication est autorisée par le pilote le 7 décembre 2026. Le déploiement est assuré par GitHub Actions ; son résultat effectif est vérifiable dans les Actions du dépôt et dans la livraison V2.
+
+La V1 est figée depuis le commit publié `78d084f2bfe9ae8db75cb6e7a0e81eb0050db9b7`, dans `mini-site/public/v1`. Son contenu applicatif et ses ressources sont conservés ; ses deux entrées portent un bandeau de version et un lien vers V2. Le manifeste `ARCHIVE.json` consigne la source et les empreintes d’origine. Ne pas régénérer la V1 à partir de la V2.
+
+Les versions partagent le stockage du carnet sur une même origine de navigateur. Télécharger le JSON avant une comparaison ; les protections contre les conflits entre onglets restent actives. Déplacer l’URL du site vers un autre domaine ne transfère pas le stockage : utiliser l’import JSON.
+
+Le workflow `.github/workflows/pages.yml` construit et contrôle le mini-site avant chaque publication depuis `main`. Il publie `mini-site/dist`, qui contient aussi la V1 et la page de comparaison. L’accord H2 porte sur le style ; H3 porte sur la livraison intégrée. Aucun résultat candidat ni validation humaine n’est inventé.
+
+## Documents et recette V2
+
+Les supports PowerPoint, PDF et Word conservent le contenu pédagogique S22 original. Les textes des 24 vues restent inchangés, y compris leur mention d’édition initiale. La [note V2](NOTE-V2.md) explique la correspondance des rubriques et les versions ; sa copie est disponible dans Ressources avec le README V2. Les changements de texte des vues demanderaient aussi une révision du PowerPoint et du PDF.
+
+L’entrée locale reste `COMMENCER-ICI.html`. Après construction : V2 dans `mini-site/dist/ouvrir-sans-installation.html`, V1 dans `mini-site/dist/v1/ouvrir-sans-installation.html`, comparaison dans `mini-site/dist/comparaison.html`. Conserver les dossiers complets.
+
+Le pilotage, les décisions H1/H2/H3, les captures et les résultats de recette sont dans `production-refonte-S22/suivi/`. Une recette technique n’est pas une validation pédagogique.
+
+Le manifeste `MANIFESTE-S22-V2.json` décrit les empreintes du livrable V2 local. `MANIFESTE-S22.json` et `RAPPORT-VERIFICATION-S22.md` restent les documents historiques de la V1.

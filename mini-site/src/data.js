@@ -3,7 +3,7 @@ export const meta = {
   date: 'Lundi 7 décembre 2026',
   edition: 'Challenge 100 Jours · Automne 2026',
   duree: '90 min + 30 min au choix',
-  statut: 'V1.0 · Support à relire par le formateur',
+  statut: 'V2 — Atelier complet · Support validé à H3 le 7 décembre 2026',
 };
 
 export const parcours = [
@@ -125,6 +125,10 @@ export const controles = [
 ];
 
 export const ressources = [
+ ['Comprendre','README-V2.md','Guide du mini-site V2 et comparaison des versions'],
+ ['Comprendre','NOTE-V2.md','Repères de navigation V1 / V2'],
+ ['Pratiquer','GUIDE-DEMO.md','Guide reproductible de démonstration'],
+ ['Relire','Checklist-grille-S22.md','Checklist et grille qualitative'],
  ['Projeter','Atelier-S22-LN-IA.pptx','PowerPoint modifiable'],
  ['Projeter','Atelier-S22-LN-IA.pdf','Présentation PDF'],
  ['Animer','Conducteur-S22.docx','Conducteur formateur Word'],

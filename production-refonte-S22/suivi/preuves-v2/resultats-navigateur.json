@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-07T17:25:02.971Z",
+  "environment": "Windows / Edge 158.0.4370.61 / Playwright",
+  "viewportDesktop": "1440 × 1000",
+  "viewportMobile": "390 × 844",
+  "results": [
+    {
+      "name": "Navigation des onze rubriques et captures",
+      "expected": "Ordre exact, une section visible, contenus réels",
+      "observed": "11 rubriques parcourues et capturées, focus H1 après navigation",
+      "status": "RÉUSSI"
+    },
+    {
+      "name": "Identifiants et schéma du formulaire",
+      "expected": "Tous les champs et contrôles présents une fois",
+      "observed": "33 champs uniques, 8 contrôles",
+      "status": "RÉUSSI"
+    },
+    {
+      "name": "24 vues et notes conservées",
+      "expected": "Texte exact S22 et navigation 1 à 24",
+      "observed": "24 titres, listes, notes vérifiés ; bornes Home/End opérationnelles",
+      "status": "RÉUSSI"
+    },
+    {
+      "name": "Projection et Échap",
+      "expected": "Projection lisible et sortie au clavier",
+      "observed": "Conforme aux assertions exécutées",
+      "status": "RÉUSSI"
+    },
+    {
+      "name": "Copie des six prompts",
+      "expected": "Presse-papiers identique au texte source",
+      "observed": "6 textes copiés et relus",
+      "status": "RÉUSSI"
+    },
+    {
+      "name": "Flashcards au clavier",
+      "expected": "Question, réponse et explication consultables",
+      "observed": "10 cartes ouvertes par Entrée",
+      "status": "RÉUSSI"
+    },
+    {
+      "name": "Quiz correction et reprise",
+      "expected": "8 réponses expliquées puis remise à zéro",
+      "observed": "Conforme aux assertions exécutées",
+      "status": "RÉUSSI"
+    },
+    {
+      "name": "Carnet V1 réel repris dans V2",
+      "expected": "Export V1 et stockage V1 lisibles sans migration",
+      "observed": "Export obtenu par clic dans V1, cinq champs repris par stockage dans V2",
+      "status": "RÉUSSI"
+    },
+    {
+      "name": "Import V1, refus JSON invalide, annuler et remplacer",
+      "expected": "Aucune perte et remplacement uniquement après choix",
+      "observed": "Conforme aux assertions exécutées",
+      "status": "RÉUSSI"
+    },
+    {
+      "name": "Validation et Portfolio sauvegardés",
+      "expected": "Champs déplacés et checklist dans le même carnet",
+      "observed": "Checklist, retour, décision À COMPLÉTER et suite persistés après rechargement",
+      "status": "RÉUSSI"
+    },
+    {
+      "name": "Export JSON et ZIP depuis Portfolio",
+      "expected": "7 pièces et réponses initiale/corrigée conservées",
+      "observed": "JSON et ZIP téléchargés ; ZIP à ouvrir par le contrôle Python indépendant",
+      "status": "RÉUSSI"
+    },
+    {
+      "name": "Cohérence de déclaration avant ZIP",
+      "expected": "Succès sans observation refusé",
+      "observed": "Conforme aux assertions exécutées",
+      "status": "RÉUSSI"
+    },
+    {
+      "name": "Stockage indisponible",
+      "expected": "Saisie conservée à l’écran et export JSON disponible",
+      "observed": "Conforme aux assertions exécutées",
+      "status": "RÉUSSI"
+    },
+    {
+      "name": "Sauvegarde locale illisible protégée",
+      "expected": "Pas d’écrasement et récupération du texte original",
+      "observed": "Conforme aux assertions exécutées",
+      "status": "RÉUSSI"
+    },
+    {
+      "name": "Conflit entre onglets",
+      "expected": "Pas d’écrasement silencieux du carnet",
+      "observed": "Conforme aux assertions exécutées",
+      "status": "RÉUSSI"
+    },
+    {
+      "name": "Ancienne ancre et liens ressources",
+      "expected": "atelier ouvre Méthode ; liens locaux répondent",
+      "observed": "15 ressources V2 et quatre entrées de comparaison accessibles",
+      "status": "RÉUSSI"
+    },
+    {
+      "name": "Comparaison V1 et V2",
+      "expected": "Version initiale identifiée et liens vers les deux versions",
+      "observed": "Conforme aux assertions exécutées",
+      "status": "RÉUSSI"
+    },
+    {
+      "name": "Mobile onze rubriques et formulaire",
+      "expected": "390 px, menu, pas de débordement de page",
+      "observed": "Conforme aux assertions exécutées",
+      "status": "RÉUSSI"
+    },
+    {
+      "name": "Ouverture portable sans serveur",
+      "expected": "V2 onze rubriques, JSON et ZIP locaux ; V1 et comparaison accessibles",
+      "observed": "Conforme aux assertions exécutées",
+      "status": "RÉUSSI"
+    },
+    {
+      "name": "Aucune erreur JavaScript",
+      "expected": "Pas d’exception pendant les interactions",
+      "observed": "Conforme aux assertions exécutées",
+      "status": "RÉUSSI"
+    }
+  ],
+  "syntheticData": true
+}

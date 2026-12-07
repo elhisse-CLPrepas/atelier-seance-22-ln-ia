@@ -1,0 +1,51 @@
+{
+  "schema": "ln-ia-s22-carnet",
+  "version": 1,
+  "carnet": {
+    "champs": {
+      "alias": "IMPORT-REMPLACEMENT-DE-TEST",
+      "date": "",
+      "projet": "",
+      "contexte": "",
+      "racine": "",
+      "etatInitial": "",
+      "objectif": "",
+      "perimetre": "",
+      "prompt": "Demande fictive de recette V2",
+      "reponseV1": "Réponse initiale de test conservée",
+      "plan": "",
+      "accordPlan": "",
+      "correction": "Correction de test conservée",
+      "reponseV2": "Réponse corrigée de test conservée",
+      "diff": "",
+      "testAvant": "",
+      "statutAvant": "NON TESTÉ",
+      "testApres": "",
+      "statutApres": "NON TESTÉ",
+      "testLiens": "",
+      "statutLiens": "NON TESTÉ",
+      "index": "",
+      "accordCommit": "",
+      "commit": "",
+      "messageCommit": "",
+      "statutCommit": "NON RÉALISÉ",
+      "etatFinal": "",
+      "journal": "",
+      "limites": "",
+      "relecture": "Observation de recette : essai fictif, aucune validation pédagogique.",
+      "decision": "À COMPLÉTER",
+      "relecteur": "",
+      "suite": "Prochaine action fictive de recette"
+    },
+    "controles": {
+      "racine": true,
+      "reference": false,
+      "mission": false,
+      "diff": false,
+      "tests": false,
+      "index": false,
+      "git": false,
+      "preuve": false
+    }
+  }
+}

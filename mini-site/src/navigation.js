@@ -1,0 +1,1 @@
+export const rubriques=[['accueil','Accueil'],['presentation','Présentation'],['methode','Méthode'],['demonstration','Démonstration'],['carnet','Carnet d’essai'],['prompts','Prompts'],['flashcards','Flashcards'],['quiz','Quiz'],['validation','Validation'],['portfolio','Portfolio'],['ressources','Ressources']];

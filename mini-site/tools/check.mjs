@@ -19,3 +19,24 @@ c.champs.statutAvant='RÉUSSI';assert(coherence(c).length>0,'Observation requise
 for(const [,file]of ressources){await fs.access(path.join(root,'public/ressources',file));await fs.access(path.join(root,'dist/ressources',file));}
 await fs.access(path.join(root,'dist/ouvrir-sans-installation.html'));
 console.log('S22 : contenu, aller-retour JSON, refus JSON invalide, réponses conservées, ZIP et ressources vérifiés.');
+
+// Contrats V2 : navigation, cinq traces exactes, ressources synchronisées et V1 figée.
+const {rubriques}=await import('../src/navigation.js');
+const {flashcards,piecesPortfolio}=await import('../src/complements.js');
+assert.deepEqual(rubriques.map(([,label])=>label),['Accueil','Présentation','Méthode','Démonstration','Carnet d’essai','Prompts','Flashcards','Quiz','Validation','Portfolio','Ressources']);
+assert.equal(new Set(rubriques.map(([id])=>id)).size,11);
+assert(flashcards.length>=8&&flashcards.every(card=>card.length===3&&card.every(text=>text.trim().length>0)),'Cartes avec question, réponse et explication');
+assert.deepEqual(pieces.filter(p=>p.name.endsWith('.md')&&!p.name.startsWith('LIRE-')).map(p=>p.name),piecesPortfolio.map(([name])=>name),'Cinq chemins des traces conservés');
+for(const [source,dest]of [['../README.md','README-V2.md'],['../NOTE-V2.md','NOTE-V2.md'],['../05-demonstration/GUIDE-DEMO.md','GUIDE-DEMO.md'],['../03-candidat/Checklist-grille-S22.md','Checklist-grille-S22.md']]){
+ assert.equal(await fs.readFile(path.resolve(root,source),'utf8'),await fs.readFile(path.join(root,'public/ressources',dest),'utf8'),'Copie ressource synchronisée : '+dest);
+}
+const archive=JSON.parse(await fs.readFile(path.join(root,'public/v1/ARCHIVE.json'),'utf8'));
+assert.equal(archive.sourceCommit,'78d084f2bfe9ae8db75cb6e7a0e81eb0050db9b7');
+const {createHash}=await import('node:crypto');
+for(const [file,hash]of Object.entries(archive.sourceHashes)){
+ const data=await fs.readFile(path.join(root,'public/v1',file));
+ if(!['index.html','ouvrir-sans-installation.html'].includes(file))assert.equal(createHash('sha256').update(data).digest('hex'),hash,'V1 inchangée : '+file);
+ assert.deepEqual(await fs.readFile(path.join(root,'dist/v1',file)),data,'V1 copiée dans dist : '+file);
+}
+await fs.access(path.join(root,'dist/comparaison.html'));
+console.log('S22 V2 : onze rubriques, flashcards, cinq chemins, documentation synchronisée et archive V1 vérifiés.');
