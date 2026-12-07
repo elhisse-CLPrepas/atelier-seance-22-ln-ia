@@ -1,0 +1,3 @@
+# Les archives publi?es doivent conserver leurs octets sur Windows et Linux.
+mini-site/public/v1/** -text
+mini-site/dist/v1/** -text

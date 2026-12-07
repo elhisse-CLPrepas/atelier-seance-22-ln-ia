@@ -33,3 +33,9 @@ Message humain reçu : « Bravo l econtrôle visuel montre less deux version et 
 Décision appliquée : H3 VALIDÉ pour le support V2, publication autorisée ; V2 à la racine, V1 sous /v1/, comparaison conservée. Les mentions d’attente H1/H2/H3 dans les passages précédents décrivent les états historiques de la mission.
 
 La modification concurrente de 02-PROMPT-MAITRE-PRODUCTION.md reste hors du commit de livraison. L’index entier est relu avant commit. Le résultat distant est contrôlé après le push ; aucune réussite de déploiement n’est présumée.
+
+## Correction de portabilité du déploiement — 7 décembre 2026
+
+Premier envoi V2 : fcd37db9a282a25e03ec32612a204ffa79ab3f7b. Workflow 47892722984 : ÉCHEC au contrôle d’empreinte V1 du CSS. Cause observée : Git normalisait les fins de ligne de l’archive Windows lors de son enregistrement ; les octets obtenus sur Linux différaient du manifeste, sans changement de contenu fonctionnel.
+
+Correction : .gitattributes marque les deux arborescences V1 -text pour conserver leurs octets exacts. Réindexation des seules archives et vérification des blobs indexés contre toutes les empreintes du manifeste. Le contrôle d’intégrité reste strict ; aucune assertion n’est désactivée. La V1 publique reste disponible durant cette réparation.
